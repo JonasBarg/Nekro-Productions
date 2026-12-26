@@ -1,6 +1,6 @@
 {
-  "multiplier": 1,
-  "generatedAt": "2026-08-08T13:35:35.311Z",
+  "multiplier": 1.75,
+  "generatedAt": "2026-12-26T07:53:04.971Z",
   "data": {
     "Adaptive Control Unit": [
       {
@@ -14,19 +14,19 @@
         "ingredients": [
           {
             "item": "Automated Wiring",
-            "rate": 5
+            "rate": 9
           },
           {
             "item": "Circuit Board",
-            "rate": 5
+            "rate": 9
           },
           {
             "item": "Heavy Modular Frame",
-            "rate": 1
+            "rate": 2
           },
           {
             "item": "Computer",
-            "rate": 2
+            "rate": 4
           }
         ]
       }
@@ -47,19 +47,19 @@
         "ingredients": [
           {
             "item": "Magnetic Field Generator",
-            "rate": 4
+            "rate": 8
           },
           {
             "item": "Neural-Quantum Processor",
-            "rate": 4
+            "rate": 8
           },
           {
             "item": "Superposition Oscillator",
-            "rate": 4
+            "rate": 8
           },
           {
             "item": "Excited Photonic Matter",
-            "rate": 100
+            "rate": 175
           }
         ]
       }
@@ -76,11 +76,11 @@
         "ingredients": [
           {
             "item": "Copper Sheet",
-            "rate": 25
+            "rate": 45
           },
           {
             "item": "Quickwire",
-            "rate": 100
+            "rate": 175
           }
         ]
       },
@@ -95,11 +95,11 @@
         "ingredients": [
           {
             "item": "Quickwire",
-            "rate": 120
+            "rate": 212
           },
           {
             "item": "Plastic",
-            "rate": 28
+            "rate": 48
           }
         ]
       }
@@ -116,11 +116,11 @@
         "ingredients": [
           {
             "item": "Aluminum Ingot",
-            "rate": 30
+            "rate": 50
           },
           {
             "item": "Copper Ingot",
-            "rate": 10
+            "rate": 20
           }
         ]
       }
@@ -137,7 +137,7 @@
         "ingredients": [
           {
             "item": "Alien Protein",
-            "rate": 10
+            "rate": 20
           }
         ]
       }
@@ -158,19 +158,19 @@
         "ingredients": [
           {
             "item": "SAM Fluctuator",
-            "rate": 12.5
+            "rate": 22.5
           },
           {
             "item": "Power Shard",
-            "rate": 7.5
+            "rate": 12.5
           },
           {
             "item": "Superposition Oscillator",
-            "rate": 7.5
+            "rate": 12.5
           },
           {
             "item": "Excited Photonic Matter",
-            "rate": 60
+            "rate": 105
           }
         ]
       }
@@ -187,7 +187,7 @@
         "ingredients": [
           {
             "item": "Hatcher Remains",
-            "rate": 20
+            "rate": 40
           }
         ]
       },
@@ -202,7 +202,7 @@
         "ingredients": [
           {
             "item": "Hog Remains",
-            "rate": 20
+            "rate": 40
           }
         ]
       },
@@ -217,7 +217,7 @@
         "ingredients": [
           {
             "item": "Spitter Remains",
-            "rate": 20
+            "rate": 40
           }
         ]
       },
@@ -232,7 +232,7 @@
         "ingredients": [
           {
             "item": "Stinger Remains",
-            "rate": 20
+            "rate": 40
           }
         ]
       }
@@ -250,7 +250,7 @@
         "ingredients": [
           {
             "item": "Aluminum Ingot",
-            "rate": 90
+            "rate": 150
           }
         ]
       },
@@ -265,11 +265,11 @@
         "ingredients": [
           {
             "item": "Aluminum Ingot",
-            "rate": 150
+            "rate": 262.5
           },
           {
             "item": "Copper Ingot",
-            "rate": 75
+            "rate": 135
           }
         ]
       }
@@ -286,11 +286,11 @@
         "ingredients": [
           {
             "item": "Aluminum Scrap",
-            "rate": 90
+            "rate": 165
           },
           {
             "item": "Silica",
-            "rate": 75
+            "rate": 135
           }
         ]
       },
@@ -305,7 +305,7 @@
         "ingredients": [
           {
             "item": "Aluminum Scrap",
-            "rate": 60
+            "rate": 120
           }
         ]
       }
@@ -326,11 +326,11 @@
         "ingredients": [
           {
             "item": "Alumina Solution",
-            "rate": 240
+            "rate": 420
           },
           {
             "item": "Coal",
-            "rate": 120
+            "rate": 240
           }
         ]
       },
@@ -349,11 +349,11 @@
         "ingredients": [
           {
             "item": "Alumina Solution",
-            "rate": 180
+            "rate": 315
           },
           {
             "item": "Petroleum Coke",
-            "rate": 60
+            "rate": 105
           }
         ]
       },
@@ -372,19 +372,19 @@
         "ingredients": [
           {
             "item": "Bauxite",
-            "rate": 150
+            "rate": 260
           },
           {
             "item": "Coal",
-            "rate": 100
+            "rate": 180
           },
           {
             "item": "Sulfuric Acid",
-            "rate": 50
+            "rate": 87.5
           },
           {
             "item": "Water",
-            "rate": 60
+            "rate": 105
           }
         ]
       }
@@ -401,11 +401,11 @@
         "ingredients": [
           {
             "item": "Adaptive Control Unit",
-            "rate": 1.5
+            "rate": 3
           },
           {
             "item": "Supercomputer",
-            "rate": 0.75
+            "rate": 1.5
           }
         ]
       }
@@ -422,11 +422,11 @@
         "ingredients": [
           {
             "item": "Stator",
-            "rate": 2.5
+            "rate": 5
           },
           {
             "item": "Cable",
-            "rate": 50
+            "rate": 87.5
           }
         ]
       },
@@ -441,15 +441,15 @@
         "ingredients": [
           {
             "item": "Stator",
-            "rate": 3.75
+            "rate": 7.5
           },
           {
             "item": "Wire",
-            "rate": 75
+            "rate": 131.25
           },
           {
             "item": "High-Speed Connector",
-            "rate": 1.875
+            "rate": 3.75
           }
         ]
       }
@@ -467,19 +467,19 @@
         "ingredients": [
           {
             "item": "Thermal Propulsion Rocket",
-            "rate": 1
-          },
-          {
-            "item": "Singularity Cell",
-            "rate": 5
-          },
-          {
-            "item": "Superposition Oscillator",
             "rate": 2
           },
           {
+            "item": "Singularity Cell",
+            "rate": 9
+          },
+          {
+            "item": "Superposition Oscillator",
+            "rate": 4
+          },
+          {
             "item": "Dark Matter Crystal",
-            "rate": 40
+            "rate": 70
           }
         ]
       }
@@ -500,15 +500,15 @@
         "ingredients": [
           {
             "item": "Sulfuric Acid",
-            "rate": 50
+            "rate": 87.5
           },
           {
             "item": "Alumina Solution",
-            "rate": 40
+            "rate": 70
           },
           {
             "item": "Aluminum Casing",
-            "rate": 20
+            "rate": 40
           }
         ]
       },
@@ -523,19 +523,19 @@
         "ingredients": [
           {
             "item": "Sulfur",
-            "rate": 45
+            "rate": 82.5
           },
           {
             "item": "Alclad Aluminum Sheet",
-            "rate": 52.5
+            "rate": 90
           },
           {
             "item": "Plastic",
-            "rate": 60
+            "rate": 105
           },
           {
             "item": "Wire",
-            "rate": 90
+            "rate": 157.5
           }
         ]
       }
@@ -552,11 +552,11 @@
         "ingredients": [
           {
             "item": "Reanimated SAM",
-            "rate": 10
+            "rate": 20
           },
           {
             "item": "Caterium Ore",
-            "rate": 150
+            "rate": 260
           }
         ]
       },
@@ -571,11 +571,11 @@
         "ingredients": [
           {
             "item": "Reanimated SAM",
-            "rate": 10
+            "rate": 20
           },
           {
             "item": "Copper Ore",
-            "rate": 180
+            "rate": 320
           }
         ]
       }
@@ -594,15 +594,15 @@
         "ingredients": [
           {
             "item": "Assembly Director System",
-            "rate": 0.5
+            "rate": 1
           },
           {
             "item": "Ficsite Trigon",
-            "rate": 40
+            "rate": 70
           },
           {
             "item": "Water",
-            "rate": 10
+            "rate": 17.5
           }
         ]
       }
@@ -619,7 +619,7 @@
         "ingredients": [
           {
             "item": "Alien Protein",
-            "rate": 15
+            "rate": 30
           }
         ]
       },
@@ -634,7 +634,7 @@
         "ingredients": [
           {
             "item": "Leaves",
-            "rate": 120
+            "rate": 216
           }
         ]
       },
@@ -649,7 +649,7 @@
         "ingredients": [
           {
             "item": "Mycelia",
-            "rate": 15
+            "rate": 30
           }
         ]
       },
@@ -664,7 +664,7 @@
         "ingredients": [
           {
             "item": "Wood",
-            "rate": 60
+            "rate": 105
           }
         ]
       }
@@ -681,11 +681,11 @@
         "ingredients": [
           {
             "item": "Coal",
-            "rate": 15
+            "rate": 30
           },
           {
             "item": "Sulfur",
-            "rate": 15
+            "rate": 30
           }
         ]
       },
@@ -700,11 +700,11 @@
         "ingredients": [
           {
             "item": "Sulfur",
-            "rate": 7.5
+            "rate": 15
           },
           {
             "item": "Compacted Coal",
-            "rate": 15
+            "rate": 30
           }
         ]
       }
@@ -747,7 +747,7 @@
         "ingredients": [
           {
             "item": "Wire",
-            "rate": 60
+            "rate": 120
           }
         ]
       },
@@ -762,11 +762,11 @@
         "ingredients": [
           {
             "item": "Wire",
-            "rate": 37.5
+            "rate": 67.5
           },
           {
             "item": "Heavy Oil Residue",
-            "rate": 15
+            "rate": 26.25
           }
         ]
       },
@@ -781,11 +781,11 @@
         "ingredients": [
           {
             "item": "Wire",
-            "rate": 45
+            "rate": 80
           },
           {
             "item": "Rubber",
-            "rate": 30
+            "rate": 55
           }
         ]
       },
@@ -800,11 +800,11 @@
         "ingredients": [
           {
             "item": "Quickwire",
-            "rate": 7.5
+            "rate": 12.5
           },
           {
             "item": "Rubber",
-            "rate": 5
+            "rate": 10
           }
         ]
       }
@@ -821,7 +821,7 @@
         "ingredients": [
           {
             "item": "Caterium Ore",
-            "rate": 45
+            "rate": 75
           }
         ]
       },
@@ -836,11 +836,11 @@
         "ingredients": [
           {
             "item": "Caterium Ore",
-            "rate": 54
+            "rate": 96
           },
           {
             "item": "Sulfuric Acid",
-            "rate": 30
+            "rate": 52.5
           }
         ]
       },
@@ -855,11 +855,11 @@
         "ingredients": [
           {
             "item": "Caterium Ore",
-            "rate": 24
+            "rate": 48
           },
           {
             "item": "Water",
-            "rate": 24
+            "rate": 42
           }
         ]
       },
@@ -874,11 +874,11 @@
         "ingredients": [
           {
             "item": "Caterium Ore",
-            "rate": 45
+            "rate": 82.5
           },
           {
             "item": "Petroleum Coke",
-            "rate": 15
+            "rate": 30
           }
         ]
       }
@@ -895,11 +895,11 @@
         "ingredients": [
           {
             "item": "Reanimated SAM",
-            "rate": 10
+            "rate": 20
           },
           {
             "item": "Copper Ore",
-            "rate": 150
+            "rate": 260
           }
         ]
       },
@@ -914,11 +914,11 @@
         "ingredients": [
           {
             "item": "Reanimated SAM",
-            "rate": 10
+            "rate": 20
           },
           {
             "item": "Raw Quartz",
-            "rate": 120
+            "rate": 210
           }
         ]
       }
@@ -964,11 +964,11 @@
         "ingredients": [
           {
             "item": "Copper Sheet",
-            "rate": 15
+            "rate": 30
           },
           {
             "item": "Plastic",
-            "rate": 30
+            "rate": 52.5
           }
         ]
       },
@@ -983,11 +983,11 @@
         "ingredients": [
           {
             "item": "Plastic",
-            "rate": 12.5
+            "rate": 22.5
           },
           {
             "item": "Quickwire",
-            "rate": 37.5
+            "rate": 66.25
           }
         ]
       },
@@ -1002,11 +1002,11 @@
         "ingredients": [
           {
             "item": "Rubber",
-            "rate": 20
+            "rate": 35
           },
           {
             "item": "Petroleum Coke",
-            "rate": 40
+            "rate": 70
           }
         ]
       },
@@ -1021,46 +1021,16 @@
         "ingredients": [
           {
             "item": "Copper Sheet",
-            "rate": 27.5
+            "rate": 47.5
           },
           {
             "item": "Silica",
-            "rate": 27.5
+            "rate": 47.5
           }
         ]
       }
     ],
     "Coal": [
-      {
-        "name": "Biocoal",
-        "products": [
-          {
-            "item": "Coal",
-            "rate": 45
-          }
-        ],
-        "ingredients": [
-          {
-            "item": "Biomass",
-            "rate": 37.5
-          }
-        ]
-      },
-      {
-        "name": "Charcoal",
-        "products": [
-          {
-            "item": "Coal",
-            "rate": 150
-          }
-        ],
-        "ingredients": [
-          {
-            "item": "Wood",
-            "rate": 15
-          }
-        ]
-      },
       {
         "name": "Coal (Iron)",
         "products": [
@@ -1072,11 +1042,11 @@
         "ingredients": [
           {
             "item": "Reanimated SAM",
-            "rate": 10
+            "rate": 20
           },
           {
             "item": "Iron Ore",
-            "rate": 180
+            "rate": 320
           }
         ]
       },
@@ -1091,11 +1061,41 @@
         "ingredients": [
           {
             "item": "Reanimated SAM",
-            "rate": 10
+            "rate": 20
           },
           {
             "item": "Limestone",
-            "rate": 360
+            "rate": 630
+          }
+        ]
+      },
+      {
+        "name": "Alt: Biocoal",
+        "products": [
+          {
+            "item": "Coal",
+            "rate": 45
+          }
+        ],
+        "ingredients": [
+          {
+            "item": "Biomass",
+            "rate": 67.5
+          }
+        ]
+      },
+      {
+        "name": "Alt: Charcoal",
+        "products": [
+          {
+            "item": "Coal",
+            "rate": 150
+          }
+        ],
+        "ingredients": [
+          {
+            "item": "Wood",
+            "rate": 30
           }
         ]
       }
@@ -1113,11 +1113,11 @@
         "ingredients": [
           {
             "item": "Coal",
-            "rate": 25
+            "rate": 45
           },
           {
             "item": "Sulfur",
-            "rate": 25
+            "rate": 45
           }
         ]
       },
@@ -1136,11 +1136,11 @@
         "ingredients": [
           {
             "item": "Rocket Fuel",
-            "rate": 40
+            "rate": 70
           },
           {
             "item": "Power Shard",
-            "rate": 2.5
+            "rate": 5
           }
         ]
       },
@@ -1159,11 +1159,11 @@
         "ingredients": [
           {
             "item": "Turbofuel",
-            "rate": 60
+            "rate": 105
           },
           {
             "item": "Nitric Acid",
-            "rate": 10
+            "rate": 17.5
           }
         ]
       },
@@ -1182,11 +1182,11 @@
         "ingredients": [
           {
             "item": "Packaged Rocket Fuel",
-            "rate": 240
+            "rate": 420
           },
           {
             "item": "Dark Matter Crystal",
-            "rate": 80
+            "rate": 140
           }
         ]
       },
@@ -1205,19 +1205,19 @@
         "ingredients": [
           {
             "item": "Fuel",
-            "rate": 100
+            "rate": 175
           },
           {
             "item": "Nitrogen Gas",
-            "rate": 75
+            "rate": 131.25
           },
           {
             "item": "Sulfur",
-            "rate": 100
+            "rate": 175
           },
           {
             "item": "Coal",
-            "rate": 50
+            "rate": 100
           }
         ]
       }
@@ -1234,15 +1234,15 @@
         "ingredients": [
           {
             "item": "Circuit Board",
-            "rate": 10
+            "rate": 17.5
           },
           {
             "item": "Cable",
-            "rate": 20
+            "rate": 35
           },
           {
             "item": "Plastic",
-            "rate": 40
+            "rate": 70
           }
         ]
       },
@@ -1257,15 +1257,15 @@
         "ingredients": [
           {
             "item": "Circuit Board",
-            "rate": 15
+            "rate": 26.25
           },
           {
             "item": "Quickwire",
-            "rate": 52.5
+            "rate": 93.75
           },
           {
             "item": "Rubber",
-            "rate": 22.5
+            "rate": 41.25
           }
         ]
       },
@@ -1280,11 +1280,11 @@
         "ingredients": [
           {
             "item": "Circuit Board",
-            "rate": 5
+            "rate": 8.33333
           },
           {
             "item": "Crystal Oscillator",
-            "rate": 1.66667
+            "rate": 3.33333
           }
         ]
       }
@@ -1301,7 +1301,7 @@
         "ingredients": [
           {
             "item": "Limestone",
-            "rate": 45
+            "rate": 75
           }
         ]
       },
@@ -1316,11 +1316,11 @@
         "ingredients": [
           {
             "item": "Silica",
-            "rate": 15
+            "rate": 25
           },
           {
             "item": "Limestone",
-            "rate": 60
+            "rate": 105
           }
         ]
       },
@@ -1335,11 +1335,11 @@
         "ingredients": [
           {
             "item": "Limestone",
-            "rate": 100
+            "rate": 180
           },
           {
             "item": "Rubber",
-            "rate": 20
+            "rate": 40
           }
         ]
       },
@@ -1354,11 +1354,11 @@
         "ingredients": [
           {
             "item": "Limestone",
-            "rate": 120
+            "rate": 220
           },
           {
             "item": "Water",
-            "rate": 100
+            "rate": 175
           }
         ]
       }
@@ -1375,19 +1375,19 @@
         "ingredients": [
           {
             "item": "Heat Sink",
-            "rate": 12
+            "rate": 24
           },
           {
             "item": "Rubber",
-            "rate": 12
+            "rate": 24
           },
           {
             "item": "Water",
-            "rate": 30
+            "rate": 52.5
           },
           {
             "item": "Nitrogen Gas",
-            "rate": 150
+            "rate": 262.5
           }
         ]
       },
@@ -1402,15 +1402,15 @@
         "ingredients": [
           {
             "item": "Heat Sink",
-            "rate": 10
+            "rate": 17.5
           },
           {
             "item": "Motor",
-            "rate": 2.5
+            "rate": 5
           },
           {
             "item": "Nitrogen Gas",
-            "rate": 60
+            "rate": 105
           }
         ]
       }
@@ -1427,7 +1427,7 @@
         "ingredients": [
           {
             "item": "Copper Ore",
-            "rate": 30
+            "rate": 60
           }
         ]
       },
@@ -1442,11 +1442,11 @@
         "ingredients": [
           {
             "item": "Copper Ore",
-            "rate": 50
+            "rate": 90
           },
           {
             "item": "Iron Ore",
-            "rate": 50
+            "rate": 90
           }
         ]
       },
@@ -1461,11 +1461,11 @@
         "ingredients": [
           {
             "item": "Copper Ore",
-            "rate": 45
+            "rate": 80
           },
           {
             "item": "Sulfuric Acid",
-            "rate": 25
+            "rate": 43.75
           }
         ]
       },
@@ -1480,11 +1480,11 @@
         "ingredients": [
           {
             "item": "Copper Ore",
-            "rate": 15
+            "rate": 27.5
           },
           {
             "item": "Water",
-            "rate": 10
+            "rate": 17.5
           }
         ]
       },
@@ -1499,11 +1499,11 @@
         "ingredients": [
           {
             "item": "Copper Ore",
-            "rate": 25
+            "rate": 45
           },
           {
             "item": "Petroleum Coke",
-            "rate": 40
+            "rate": 70
           }
         ]
       }
@@ -1520,11 +1520,11 @@
         "ingredients": [
           {
             "item": "Reanimated SAM",
-            "rate": 10
+            "rate": 20
           },
           {
             "item": "Raw Quartz",
-            "rate": 100
+            "rate": 180
           }
         ]
       },
@@ -1539,11 +1539,11 @@
         "ingredients": [
           {
             "item": "Reanimated SAM",
-            "rate": 10
+            "rate": 20
           },
           {
             "item": "Sulfur",
-            "rate": 120
+            "rate": 210
           }
         ]
       }
@@ -1560,7 +1560,7 @@
         "ingredients": [
           {
             "item": "Copper Ingot",
-            "rate": 300
+            "rate": 530
           }
         ]
       }
@@ -1577,7 +1577,7 @@
         "ingredients": [
           {
             "item": "Copper Ingot",
-            "rate": 20
+            "rate": 40
           }
         ]
       },
@@ -1592,11 +1592,11 @@
         "ingredients": [
           {
             "item": "Copper Ingot",
-            "rate": 22.5
+            "rate": 37.5
           },
           {
             "item": "Water",
-            "rate": 22.5
+            "rate": 39.375
           }
         ]
       }
@@ -1634,15 +1634,15 @@
         "ingredients": [
           {
             "item": "Quartz Crystal",
-            "rate": 18
+            "rate": 31.5
           },
           {
             "item": "Cable",
-            "rate": 14
+            "rate": 24.5
           },
           {
             "item": "Reinforced Iron Plate",
-            "rate": 2.5
+            "rate": 4.5
           }
         ]
       },
@@ -1657,15 +1657,15 @@
         "ingredients": [
           {
             "item": "Quartz Crystal",
-            "rate": 18.75
+            "rate": 33.75
           },
           {
             "item": "Rubber",
-            "rate": 13.125
+            "rate": 22.5
           },
           {
             "item": "AI Limiter",
-            "rate": 1.875
+            "rate": 3.75
           }
         ]
       }
@@ -1683,11 +1683,11 @@
         "ingredients": [
           {
             "item": "Diamonds",
-            "rate": 30
+            "rate": 60
           },
           {
             "item": "Dark Matter Residue",
-            "rate": 150
+            "rate": 262.5
           }
         ]
       },
@@ -1702,7 +1702,7 @@
         "ingredients": [
           {
             "item": "Dark Matter Residue",
-            "rate": 200
+            "rate": 350
           }
         ]
       },
@@ -1717,11 +1717,11 @@
         "ingredients": [
           {
             "item": "Time Crystal",
-            "rate": 30
+            "rate": 60
           },
           {
             "item": "Dark Matter Residue",
-            "rate": 150
+            "rate": 262.5
           }
         ]
       }
@@ -1738,7 +1738,7 @@
         "ingredients": [
           {
             "item": "Coal",
-            "rate": 600
+            "rate": 1050
           }
         ]
       },
@@ -1753,11 +1753,11 @@
         "ingredients": [
           {
             "item": "Coal",
-            "rate": 240
+            "rate": 420
           },
           {
             "item": "Limestone",
-            "rate": 480
+            "rate": 840
           }
         ]
       },
@@ -1772,7 +1772,7 @@
         "ingredients": [
           {
             "item": "Crude Oil",
-            "rate": 200
+            "rate": 350
           }
         ]
       },
@@ -1787,7 +1787,7 @@
         "ingredients": [
           {
             "item": "Petroleum Coke",
-            "rate": 720
+            "rate": 1260
           }
         ]
       },
@@ -1802,11 +1802,11 @@
         "ingredients": [
           {
             "item": "Coal",
-            "rate": 120
+            "rate": 210
           },
           {
             "item": "Quartz Crystal",
-            "rate": 45
+            "rate": 75
           }
         ]
       },
@@ -1821,11 +1821,11 @@
         "ingredients": [
           {
             "item": "Coal",
-            "rate": 600
+            "rate": 1060
           },
           {
             "item": "Packaged Turbofuel",
-            "rate": 40
+            "rate": 80
           }
         ]
       }
@@ -1842,11 +1842,11 @@
         "ingredients": [
           {
             "item": "Stator",
-            "rate": 6
+            "rate": 10
           },
           {
             "item": "AI Limiter",
-            "rate": 4
+            "rate": 8
           }
         ]
       },
@@ -1861,11 +1861,11 @@
         "ingredients": [
           {
             "item": "Stator",
-            "rate": 8
+            "rate": 16
           },
           {
             "item": "High-Speed Connector",
-            "rate": 4
+            "rate": 8
           }
         ]
       }
@@ -1882,7 +1882,7 @@
         "ingredients": [
           {
             "item": "Plastic",
-            "rate": 30
+            "rate": 60
           }
         ]
       },
@@ -2049,11 +2049,11 @@
         "ingredients": [
           {
             "item": "Iron Plate",
-            "rate": 30
+            "rate": 60
           },
           {
             "item": "Copper Sheet",
-            "rate": 15
+            "rate": 30
           }
         ]
       },
@@ -2068,7 +2068,7 @@
         "ingredients": [
           {
             "item": "Steel Ingot",
-            "rate": 40
+            "rate": 70
           }
         ]
       }
@@ -2085,7 +2085,7 @@
         "ingredients": [
           {
             "item": "Aluminum Ingot",
-            "rate": 60
+            "rate": 120
           }
         ]
       },
@@ -2178,11 +2178,11 @@
         "ingredients": [
           {
             "item": "Steel Beam",
-            "rate": 18
+            "rate": 30
           },
           {
             "item": "Concrete",
-            "rate": 36
+            "rate": 66
           }
         ]
       },
@@ -2197,11 +2197,11 @@
         "ingredients": [
           {
             "item": "Steel Pipe",
-            "rate": 24
+            "rate": 44
           },
           {
             "item": "Concrete",
-            "rate": 20
+            "rate": 36
           }
         ]
       }
@@ -2218,11 +2218,11 @@
         "ingredients": [
           {
             "item": "Plutonium Pellet",
-            "rate": 10
+            "rate": 20
           },
           {
             "item": "Concrete",
-            "rate": 20
+            "rate": 35
           }
         ]
       },
@@ -2237,11 +2237,11 @@
         "ingredients": [
           {
             "item": "Non-Fissile Uranium",
-            "rate": 75
+            "rate": 131.5
           },
           {
             "item": "Aluminum Casing",
-            "rate": 10
+            "rate": 17.5
           }
         ]
       }
@@ -2262,15 +2262,15 @@
         "ingredients": [
           {
             "item": "Uranium",
-            "rate": 50
+            "rate": 90
           },
           {
             "item": "Concrete",
-            "rate": 15
+            "rate": 25
           },
           {
             "item": "Sulfuric Acid",
-            "rate": 40
+            "rate": 70
           }
         ]
       },
@@ -2285,19 +2285,19 @@
         "ingredients": [
           {
             "item": "Uranium",
-            "rate": 25
+            "rate": 45
           },
           {
             "item": "Silica",
-            "rate": 15
-          },
-          {
-            "item": "Sulfur",
             "rate": 25
           },
           {
+            "item": "Sulfur",
+            "rate": 45
+          },
+          {
             "item": "Quickwire",
-            "rate": 75
+            "rate": 130
           }
         ]
       }
@@ -2314,11 +2314,11 @@
         "ingredients": [
           {
             "item": "Mycelia",
-            "rate": 15
+            "rate": 30
           },
           {
             "item": "Biomass",
-            "rate": 75
+            "rate": 135
           }
         ]
       },
@@ -2333,11 +2333,11 @@
         "ingredients": [
           {
             "item": "Polymer Resin",
-            "rate": 30
+            "rate": 60
           },
           {
             "item": "Water",
-            "rate": 30
+            "rate": 52.5
           }
         ]
       }
@@ -2355,11 +2355,11 @@
         "ingredients": [
           {
             "item": "Reanimated SAM",
-            "rate": 60
+            "rate": 120
           },
           {
             "item": "Aluminum Ingot",
-            "rate": 120
+            "rate": 210
           }
         ]
       },
@@ -2374,11 +2374,11 @@
         "ingredients": [
           {
             "item": "Reanimated SAM",
-            "rate": 45
+            "rate": 75
           },
           {
             "item": "Caterium Ingot",
-            "rate": 60
+            "rate": 105
           }
         ]
       },
@@ -2393,11 +2393,11 @@
         "ingredients": [
           {
             "item": "Reanimated SAM",
-            "rate": 40
+            "rate": 70
           },
           {
             "item": "Iron Ingot",
-            "rate": 240
+            "rate": 420
           }
         ]
       }
@@ -2414,7 +2414,7 @@
         "ingredients": [
           {
             "item": "Ficsite Ingot",
-            "rate": 10
+            "rate": 20
           }
         ]
       }
@@ -2431,15 +2431,15 @@
         "ingredients": [
           {
             "item": "Plutonium Waste",
-            "rate": 10
+            "rate": 20
           },
           {
             "item": "Singularity Cell",
-            "rate": 10
+            "rate": 20
           },
           {
             "item": "Dark Matter Residue",
-            "rate": 200
+            "rate": 350
           }
         ]
       }
@@ -2460,19 +2460,19 @@
         "ingredients": [
           {
             "item": "Ficsonium",
-            "rate": 5
+            "rate": 10
           },
           {
             "item": "Electromagnetic Control Rod",
-            "rate": 5
+            "rate": 10
           },
           {
             "item": "Ficsite Trigon",
-            "rate": 100
+            "rate": 175
           },
           {
             "item": "Excited Photonic Matter",
-            "rate": 50
+            "rate": 87.5
           }
         ]
       }
@@ -2490,15 +2490,15 @@
         "ingredients": [
           {
             "item": "Heavy Modular Frame",
-            "rate": 1.5
+            "rate": 3
           },
           {
             "item": "Aluminum Casing",
-            "rate": 75
+            "rate": 132
           },
           {
             "item": "Nitrogen Gas",
-            "rate": 37.5
+            "rate": 65.625
           }
         ]
       },
@@ -2513,19 +2513,19 @@
         "ingredients": [
           {
             "item": "Heavy Modular Frame",
-            "rate": 3
+            "rate": 6
           },
           {
             "item": "Aluminum Ingot",
-            "rate": 150
+            "rate": 264
           },
           {
             "item": "Nitric Acid",
-            "rate": 24
+            "rate": 42
           },
           {
             "item": "Fuel",
-            "rate": 30
+            "rate": 52.5
           }
         ]
       }
@@ -2542,15 +2542,15 @@
         "ingredients": [
           {
             "item": "Fabric",
-            "rate": 15
-          },
-          {
-            "item": "Coal",
             "rate": 30
           },
           {
+            "item": "Coal",
+            "rate": 52.5
+          },
+          {
             "item": "Iron Plate",
-            "rate": 15
+            "rate": 30
           }
         ]
       },
@@ -2618,15 +2618,15 @@
         "ingredients": [
           {
             "item": "Gas Filter",
-            "rate": 3.75
+            "rate": 7.5
           },
           {
             "item": "Quickwire",
-            "rate": 30
+            "rate": 52.5
           },
           {
             "item": "Aluminum Casing",
-            "rate": 3.75
+            "rate": 7.5
           }
         ]
       }
@@ -2643,11 +2643,11 @@
         "ingredients": [
           {
             "item": "Alclad Aluminum Sheet",
-            "rate": 37.5
+            "rate": 67.5
           },
           {
             "item": "Copper Sheet",
-            "rate": 22.5
+            "rate": 37.5
           }
         ]
       },
@@ -2662,11 +2662,11 @@
         "ingredients": [
           {
             "item": "Aluminum Casing",
-            "rate": 30
+            "rate": 50
           },
           {
             "item": "Rubber",
-            "rate": 30
+            "rate": 50
           }
         ]
       }
@@ -2683,19 +2683,19 @@
         "ingredients": [
           {
             "item": "Modular Frame",
-            "rate": 10
+            "rate": 18
           },
           {
             "item": "Steel Pipe",
-            "rate": 40
+            "rate": 70
           },
           {
             "item": "Encased Industrial Beam",
-            "rate": 10
+            "rate": 18
           },
           {
             "item": "Screws",
-            "rate": 240
+            "rate": 420
           }
         ]
       },
@@ -2710,19 +2710,19 @@
         "ingredients": [
           {
             "item": "Modular Frame",
-            "rate": 7.5
+            "rate": 13.125
           },
           {
             "item": "Encased Industrial Beam",
-            "rate": 9.375
+            "rate": 16.875
           },
           {
             "item": "Steel Pipe",
-            "rate": 33.75
+            "rate": 59.0625
           },
           {
             "item": "Concrete",
-            "rate": 20.625
+            "rate": 36.5625
           }
         ]
       },
@@ -2737,19 +2737,19 @@
         "ingredients": [
           {
             "item": "Modular Frame",
-            "rate": 18.75
+            "rate": 33.75
           },
           {
             "item": "Encased Industrial Beam",
-            "rate": 11.25
+            "rate": 18.75
           },
           {
             "item": "Rubber",
-            "rate": 75
+            "rate": 131.25
           },
           {
             "item": "Screws",
-            "rate": 390
+            "rate": 682.5
           }
         ]
       }
@@ -2766,15 +2766,15 @@
         "ingredients": [
           {
             "item": "Quickwire",
-            "rate": 210
+            "rate": 367.5
           },
           {
             "item": "Cable",
-            "rate": 37.5
+            "rate": 67.5
           },
           {
             "item": "Circuit Board",
-            "rate": 3.75
+            "rate": 7.5
           }
         ]
       },
@@ -2789,15 +2789,15 @@
         "ingredients": [
           {
             "item": "Quickwire",
-            "rate": 90
+            "rate": 157.5
           },
           {
             "item": "Silica",
-            "rate": 37.5
+            "rate": 66
           },
           {
             "item": "Circuit Board",
-            "rate": 3
+            "rate": 6
           }
         ]
       }
@@ -2844,7 +2844,7 @@
         "ingredients": [
           {
             "item": "Iron Ore",
-            "rate": 30
+            "rate": 60
           }
         ]
       },
@@ -2859,11 +2859,11 @@
         "ingredients": [
           {
             "item": "Iron Ore",
-            "rate": 25
+            "rate": 45
           },
           {
             "item": "Limestone",
-            "rate": 40
+            "rate": 70
           }
         ]
       },
@@ -2878,11 +2878,11 @@
         "ingredients": [
           {
             "item": "Iron Ore",
-            "rate": 40
+            "rate": 70
           },
           {
             "item": "Copper Ore",
-            "rate": 10
+            "rate": 20
           }
         ]
       },
@@ -2897,11 +2897,11 @@
         "ingredients": [
           {
             "item": "Iron Ore",
-            "rate": 50
+            "rate": 90
           },
           {
             "item": "Sulfuric Acid",
-            "rate": 10
+            "rate": 17.5
           }
         ]
       },
@@ -2916,11 +2916,11 @@
         "ingredients": [
           {
             "item": "Iron Ore",
-            "rate": 35
+            "rate": 60
           },
           {
             "item": "Water",
-            "rate": 20
+            "rate": 35
           }
         ]
       }
@@ -2937,11 +2937,11 @@
         "ingredients": [
           {
             "item": "Reanimated SAM",
-            "rate": 10
+            "rate": 20
           },
           {
             "item": "Limestone",
-            "rate": 240
+            "rate": 420
           }
         ]
       }
@@ -2958,7 +2958,7 @@
         "ingredients": [
           {
             "item": "Iron Ingot",
-            "rate": 30
+            "rate": 50
           }
         ]
       },
@@ -2973,11 +2973,11 @@
         "ingredients": [
           {
             "item": "Iron Ingot",
-            "rate": 37.5
+            "rate": 67.5
           },
           {
             "item": "Plastic",
-            "rate": 7.5
+            "rate": 15
           }
         ]
       },
@@ -2992,11 +2992,11 @@
         "ingredients": [
           {
             "item": "Iron Ingot",
-            "rate": 15
+            "rate": 30
           },
           {
             "item": "Steel Ingot",
-            "rate": 15
+            "rate": 30
           }
         ]
       }
@@ -3013,7 +3013,7 @@
         "ingredients": [
           {
             "item": "Iron Ingot",
-            "rate": 15
+            "rate": 30
           }
         ]
       },
@@ -3028,7 +3028,7 @@
         "ingredients": [
           {
             "item": "Aluminum Ingot",
-            "rate": 7.5
+            "rate": 15
           }
         ]
       },
@@ -3043,7 +3043,7 @@
         "ingredients": [
           {
             "item": "Steel Ingot",
-            "rate": 12
+            "rate": 24
           }
         ]
       }
@@ -3090,11 +3090,11 @@
         "ingredients": [
           {
             "item": "Reanimated SAM",
-            "rate": 10
+            "rate": 20
           },
           {
             "item": "Sulfur",
-            "rate": 20
+            "rate": 40
           }
         ]
       }
@@ -3111,11 +3111,11 @@
         "ingredients": [
           {
             "item": "Versatile Framework",
-            "rate": 2.5
+            "rate": 4.5
           },
           {
             "item": "Electromagnetic Control Rod",
-            "rate": 1
+            "rate": 2
           }
         ]
       }
@@ -3238,11 +3238,11 @@
         "ingredients": [
           {
             "item": "Steel Pipe",
-            "rate": 4
+            "rate": 7
           },
           {
             "item": "Iron Plate",
-            "rate": 4
+            "rate": 7
           }
         ]
       }
@@ -3259,15 +3259,15 @@
         "ingredients": [
           {
             "item": "Motor",
-            "rate": 2
+            "rate": 4
           },
           {
             "item": "Rubber",
-            "rate": 15
+            "rate": 26
           },
           {
             "item": "Smart Plating",
-            "rate": 2
+            "rate": 4
           }
         ]
       }
@@ -3284,11 +3284,11 @@
         "ingredients": [
           {
             "item": "Reinforced Iron Plate",
-            "rate": 3
+            "rate": 5
           },
           {
             "item": "Iron Rod",
-            "rate": 12
+            "rate": 21
           }
         ]
       },
@@ -3303,11 +3303,11 @@
         "ingredients": [
           {
             "item": "Reinforced Iron Plate",
-            "rate": 7.5
+            "rate": 12.5
           },
           {
             "item": "Screws",
-            "rate": 140
+            "rate": 245
           }
         ]
       },
@@ -3322,11 +3322,11 @@
         "ingredients": [
           {
             "item": "Reinforced Iron Plate",
-            "rate": 2
+            "rate": 4
           },
           {
             "item": "Steel Pipe",
-            "rate": 10
+            "rate": 18
           }
         ]
       }
@@ -3343,11 +3343,11 @@
         "ingredients": [
           {
             "item": "Rotor",
-            "rate": 10
+            "rate": 20
           },
           {
             "item": "Stator",
-            "rate": 10
+            "rate": 20
           }
         ]
       },
@@ -3362,11 +3362,11 @@
         "ingredients": [
           {
             "item": "Electromagnetic Control Rod",
-            "rate": 3.75
+            "rate": 7.5
           },
           {
             "item": "Rotor",
-            "rate": 7.5
+            "rate": 15
           }
         ]
       },
@@ -3381,15 +3381,15 @@
         "ingredients": [
           {
             "item": "Rotor",
-            "rate": 3.75
+            "rate": 6.25
           },
           {
             "item": "Stator",
-            "rate": 3.75
+            "rate": 6.25
           },
           {
             "item": "Crystal Oscillator",
-            "rate": 1.25
+            "rate": 2.5
           }
         ]
       }
@@ -3411,19 +3411,19 @@
         "ingredients": [
           {
             "item": "Time Crystal",
-            "rate": 15
+            "rate": 27
           },
           {
             "item": "Supercomputer",
-            "rate": 3
+            "rate": 6
           },
           {
             "item": "Ficsite Trigon",
-            "rate": 45
+            "rate": 78
           },
           {
             "item": "Excited Photonic Matter",
-            "rate": 75
+            "rate": 131.25
           }
         ]
       }
@@ -3440,11 +3440,11 @@
         "ingredients": [
           {
             "item": "Nobelisk",
-            "rate": 7.5
+            "rate": 12.5
           },
           {
             "item": "Smokeless Powder",
-            "rate": 10
+            "rate": 17.5
           }
         ]
       },
@@ -3459,11 +3459,11 @@
         "ingredients": [
           {
             "item": "Nobelisk",
-            "rate": 5
+            "rate": 10
           },
           {
             "item": "Biomass",
-            "rate": 50
+            "rate": 90
           }
         ]
       },
@@ -3478,11 +3478,11 @@
         "ingredients": [
           {
             "item": "Black Powder",
-            "rate": 20
+            "rate": 40
           },
           {
             "item": "Steel Pipe",
-            "rate": 20
+            "rate": 40
           }
         ]
       },
@@ -3520,19 +3520,19 @@
         "ingredients": [
           {
             "item": "Nobelisk",
-            "rate": 2.5
+            "rate": 4.5
           },
           {
             "item": "Encased Uranium Cell",
-            "rate": 10
+            "rate": 17.5
           },
           {
             "item": "Smokeless Powder",
-            "rate": 5
+            "rate": 9
           },
           {
             "item": "AI Limiter",
-            "rate": 3
+            "rate": 5.5
           }
         ]
       },
@@ -3547,11 +3547,11 @@
         "ingredients": [
           {
             "item": "Nobelisk",
-            "rate": 5
+            "rate": 9
           },
           {
             "item": "Crystal Oscillator",
-            "rate": 1
+            "rate": 2
           }
         ]
       }
@@ -3572,19 +3572,19 @@
         "ingredients": [
           {
             "item": "Uranium Waste",
-            "rate": 37.5
+            "rate": 65
           },
           {
             "item": "Silica",
-            "rate": 25
+            "rate": 45
           },
           {
             "item": "Nitric Acid",
-            "rate": 15
+            "rate": 26.25
           },
           {
             "item": "Sulfuric Acid",
-            "rate": 15
+            "rate": 26.25
           }
         ]
       },
@@ -3603,19 +3603,19 @@
         "ingredients": [
           {
             "item": "Uranium",
-            "rate": 25
+            "rate": 45
           },
           {
             "item": "Uranium Waste",
-            "rate": 25
+            "rate": 45
           },
           {
             "item": "Nitric Acid",
-            "rate": 15
+            "rate": 26.25
           },
           {
             "item": "Sulfuric Acid",
-            "rate": 25
+            "rate": 43.75
           }
         ]
       }
@@ -3632,11 +3632,11 @@
         "ingredients": [
           {
             "item": "Copper Powder",
-            "rate": 100
+            "rate": 175
           },
           {
             "item": "Pressure Conversion Cube",
-            "rate": 0.5
+            "rate": 1
           }
         ]
       }
@@ -3971,7 +3971,7 @@
         "ingredients": [
           {
             "item": "Heavy Oil Residue",
-            "rate": 40
+            "rate": 70
           }
         ]
       }
@@ -3992,7 +3992,7 @@
         "ingredients": [
           {
             "item": "Crude Oil",
-            "rate": 30
+            "rate": 52.5
           }
         ]
       },
@@ -4007,11 +4007,11 @@
         "ingredients": [
           {
             "item": "Polymer Resin",
-            "rate": 60
+            "rate": 110
           },
           {
             "item": "Water",
-            "rate": 20
+            "rate": 35
           }
         ]
       },
@@ -4026,11 +4026,11 @@
         "ingredients": [
           {
             "item": "Rubber",
-            "rate": 30
+            "rate": 55
           },
           {
             "item": "Fuel",
-            "rate": 30
+            "rate": 52.5
           }
         ]
       }
@@ -4047,19 +4047,19 @@
         "ingredients": [
           {
             "item": "Encased Plutonium Cell",
-            "rate": 7.5
+            "rate": 13.25
           },
           {
             "item": "Steel Beam",
-            "rate": 4.5
+            "rate": 8
           },
           {
             "item": "Electromagnetic Control Rod",
-            "rate": 1.5
+            "rate": 2.75
           },
           {
             "item": "Heat Sink",
-            "rate": 2.5
+            "rate": 4.5
           }
         ]
       },
@@ -4074,11 +4074,11 @@
         "ingredients": [
           {
             "item": "Encased Plutonium Cell",
-            "rate": 10
+            "rate": 17.5
           },
           {
             "item": "Pressure Conversion Cube",
-            "rate": 0.5
+            "rate": 1
           }
         ]
       }
@@ -4095,11 +4095,11 @@
         "ingredients": [
           {
             "item": "Non-Fissile Uranium",
-            "rate": 100
+            "rate": 175
           },
           {
             "item": "Uranium Waste",
-            "rate": 25
+            "rate": 44
           }
         ]
       }
@@ -4141,7 +4141,7 @@
         "ingredients": [
           {
             "item": "Crude Oil",
-            "rate": 60
+            "rate": 105
           }
         ]
       },
@@ -4160,7 +4160,7 @@
         "ingredients": [
           {
             "item": "Crude Oil",
-            "rate": 30
+            "rate": 52.5
           }
         ]
       },
@@ -4179,7 +4179,7 @@
         "ingredients": [
           {
             "item": "Crude Oil",
-            "rate": 60
+            "rate": 105
           }
         ]
       }
@@ -4196,7 +4196,7 @@
         "ingredients": [
           {
             "item": "Blue Power Slug",
-            "rate": 7.5
+            "rate": 15
           }
         ]
       },
@@ -4211,7 +4211,7 @@
         "ingredients": [
           {
             "item": "Yellow Power Slug",
-            "rate": 5
+            "rate": 10
           }
         ]
       },
@@ -4226,7 +4226,7 @@
         "ingredients": [
           {
             "item": "Purple Power Slug",
-            "rate": 2.5
+            "rate": 5
           }
         ]
       },
@@ -4245,19 +4245,19 @@
         "ingredients": [
           {
             "item": "Time Crystal",
-            "rate": 10
+            "rate": 20
           },
           {
             "item": "Dark Matter Crystal",
-            "rate": 10
+            "rate": 20
           },
           {
             "item": "Quartz Crystal",
-            "rate": 60
+            "rate": 105
           },
           {
             "item": "Excited Photonic Matter",
-            "rate": 60
+            "rate": 105
           }
         ]
       }
@@ -4275,11 +4275,11 @@
         "ingredients": [
           {
             "item": "Fused Modular Frame",
-            "rate": 1
+            "rate": 2
           },
           {
             "item": "Radio Control Unit",
-            "rate": 2
+            "rate": 4
           }
         ]
       }
@@ -4296,7 +4296,7 @@
         "ingredients": [
           {
             "item": "Raw Quartz",
-            "rate": 37.5
+            "rate": 67.5
           }
         ]
       },
@@ -4311,11 +4311,11 @@
         "ingredients": [
           {
             "item": "Raw Quartz",
-            "rate": 75
+            "rate": 132
           },
           {
             "item": "Coal",
-            "rate": 36
+            "rate": 63
           }
         ]
       },
@@ -4330,11 +4330,11 @@
         "ingredients": [
           {
             "item": "Raw Quartz",
-            "rate": 67.5
+            "rate": 120
           },
           {
             "item": "Water",
-            "rate": 37.5
+            "rate": 65.625
           }
         ]
       },
@@ -4353,11 +4353,11 @@
         "ingredients": [
           {
             "item": "Raw Quartz",
-            "rate": 120
+            "rate": 210
           },
           {
             "item": "Nitric Acid",
-            "rate": 10
+            "rate": 17.5
           }
         ]
       }
@@ -4374,7 +4374,7 @@
         "ingredients": [
           {
             "item": "Caterium Ingot",
-            "rate": 12
+            "rate": 24
           }
         ]
       },
@@ -4389,11 +4389,11 @@
         "ingredients": [
           {
             "item": "Caterium Ingot",
-            "rate": 7.5
+            "rate": 15
           },
           {
             "item": "Copper Ingot",
-            "rate": 37.5
+            "rate": 67.5
           }
         ]
       }
@@ -4410,15 +4410,15 @@
         "ingredients": [
           {
             "item": "Aluminum Casing",
-            "rate": 40
+            "rate": 70
           },
           {
             "item": "Crystal Oscillator",
-            "rate": 1.25
+            "rate": 2.5
           },
           {
             "item": "Computer",
-            "rate": 2.5
+            "rate": 5
           }
         ]
       },
@@ -4433,15 +4433,15 @@
         "ingredients": [
           {
             "item": "Heat Sink",
-            "rate": 15
+            "rate": 26.25
           },
           {
             "item": "High-Speed Connector",
-            "rate": 7.5
+            "rate": 15
           },
           {
             "item": "Quartz Crystal",
-            "rate": 45
+            "rate": 78.75
           }
         ]
       },
@@ -4456,19 +4456,19 @@
         "ingredients": [
           {
             "item": "Crystal Oscillator",
-            "rate": 1.5
+            "rate": 3
           },
           {
             "item": "Circuit Board",
-            "rate": 15
+            "rate": 27
           },
           {
             "item": "Aluminum Casing",
-            "rate": 90
+            "rate": 157.5
           },
           {
             "item": "Rubber",
-            "rate": 45
+            "rate": 79.5
           }
         ]
       }
@@ -4485,11 +4485,11 @@
         "ingredients": [
           {
             "item": "Reanimated SAM",
-            "rate": 10
+            "rate": 20
           },
           {
             "item": "Bauxite",
-            "rate": 100
+            "rate": 180
           }
         ]
       },
@@ -4504,11 +4504,11 @@
         "ingredients": [
           {
             "item": "Reanimated SAM",
-            "rate": 10
+            "rate": 20
           },
           {
             "item": "Coal",
-            "rate": 240
+            "rate": 420
           }
         ]
       }
@@ -4525,7 +4525,7 @@
         "ingredients": [
           {
             "item": "SAM",
-            "rate": 120
+            "rate": 210
           }
         ]
       }
@@ -4542,15 +4542,15 @@
         "ingredients": [
           {
             "item": "Iron Rebar",
-            "rate": 10
+            "rate": 20
           },
           {
             "item": "Smokeless Powder",
-            "rate": 10
+            "rate": 20
           },
           {
             "item": "Steel Pipe",
-            "rate": 10
+            "rate": 20
           }
         ]
       },
@@ -4565,7 +4565,7 @@
         "ingredients": [
           {
             "item": "Iron Rod",
-            "rate": 15
+            "rate": 30
           }
         ]
       },
@@ -4603,11 +4603,11 @@
         "ingredients": [
           {
             "item": "Iron Rebar",
-            "rate": 10
+            "rate": 20
           },
           {
             "item": "Quartz Crystal",
-            "rate": 15
+            "rate": 25
           }
         ]
       },
@@ -4622,11 +4622,11 @@
         "ingredients": [
           {
             "item": "Iron Rebar",
-            "rate": 10
+            "rate": 20
           },
           {
             "item": "Quickwire",
-            "rate": 50
+            "rate": 90
           }
         ]
       }
@@ -4643,11 +4643,11 @@
         "ingredients": [
           {
             "item": "Iron Plate",
-            "rate": 30
+            "rate": 55
           },
           {
             "item": "Screws",
-            "rate": 60
+            "rate": 105
           }
         ]
       },
@@ -4662,11 +4662,11 @@
         "ingredients": [
           {
             "item": "Iron Plate",
-            "rate": 11.25
+            "rate": 18.75
           },
           {
             "item": "Rubber",
-            "rate": 3.75
+            "rate": 7.5
           }
         ]
       },
@@ -4681,11 +4681,11 @@
         "ingredients": [
           {
             "item": "Iron Plate",
-            "rate": 90
+            "rate": 160
           },
           {
             "item": "Screws",
-            "rate": 250
+            "rate": 440
           }
         ]
       },
@@ -4700,11 +4700,11 @@
         "ingredients": [
           {
             "item": "Iron Plate",
-            "rate": 18.75
+            "rate": 33.75
           },
           {
             "item": "Wire",
-            "rate": 37.5
+            "rate": 65.625
           }
         ]
       }
@@ -4721,11 +4721,11 @@
         "ingredients": [
           {
             "item": "Rifle Ammo",
-            "rate": 50
+            "rate": 87.5
           },
           {
             "item": "High-Speed Connector",
-            "rate": 2.5
+            "rate": 5
           }
         ]
       },
@@ -4767,11 +4767,11 @@
         "ingredients": [
           {
             "item": "Copper Sheet",
-            "rate": 15
+            "rate": 25
           },
           {
             "item": "Smokeless Powder",
-            "rate": 10
+            "rate": 20
           }
         ]
       },
@@ -4786,15 +4786,15 @@
         "ingredients": [
           {
             "item": "Rifle Ammo",
-            "rate": 125
+            "rate": 220
           },
           {
             "item": "Aluminum Casing",
-            "rate": 15
+            "rate": 25
           },
           {
             "item": "Packaged Turbofuel",
-            "rate": 15
+            "rate": 25
           }
         ]
       },
@@ -4809,15 +4809,15 @@
         "ingredients": [
           {
             "item": "Rifle Ammo",
-            "rate": 125
+            "rate": 220
           },
           {
             "item": "Aluminum Casing",
-            "rate": 15
+            "rate": 25
           },
           {
             "item": "Turbofuel",
-            "rate": 15
+            "rate": 26.25
           }
         ]
       }
@@ -4834,11 +4834,11 @@
         "ingredients": [
           {
             "item": "Iron Rod",
-            "rate": 20
+            "rate": 36
           },
           {
             "item": "Screws",
-            "rate": 100
+            "rate": 176
           }
         ]
       },
@@ -4853,11 +4853,11 @@
         "ingredients": [
           {
             "item": "Copper Sheet",
-            "rate": 22.5
+            "rate": 41.25
           },
           {
             "item": "Screws",
-            "rate": 195
+            "rate": 341.25
           }
         ]
       },
@@ -4872,11 +4872,11 @@
         "ingredients": [
           {
             "item": "Steel Pipe",
-            "rate": 10
+            "rate": 20
           },
           {
             "item": "Wire",
-            "rate": 30
+            "rate": 55
           }
         ]
       }
@@ -4893,11 +4893,11 @@
         "ingredients": [
           {
             "item": "Polymer Resin",
-            "rate": 40
+            "rate": 70
           },
           {
             "item": "Water",
-            "rate": 40
+            "rate": 70
           }
         ]
       },
@@ -4916,7 +4916,7 @@
         "ingredients": [
           {
             "item": "Crude Oil",
-            "rate": 30
+            "rate": 52.5
           }
         ]
       },
@@ -4931,11 +4931,11 @@
         "ingredients": [
           {
             "item": "Plastic",
-            "rate": 30
+            "rate": 55
           },
           {
             "item": "Fuel",
-            "rate": 30
+            "rate": 52.5
           }
         ]
       }
@@ -4953,15 +4953,15 @@
         "ingredients": [
           {
             "item": "Reanimated SAM",
-            "rate": 60
+            "rate": 110
           },
           {
             "item": "Wire",
-            "rate": 50
+            "rate": 90
           },
           {
             "item": "Steel Pipe",
-            "rate": 30
+            "rate": 50
           }
         ]
       }
@@ -4978,7 +4978,7 @@
         "ingredients": [
           {
             "item": "Iron Rod",
-            "rate": 10
+            "rate": 20
           }
         ]
       },
@@ -4993,7 +4993,7 @@
         "ingredients": [
           {
             "item": "Iron Ingot",
-            "rate": 12.5
+            "rate": 22.5
           }
         ]
       },
@@ -5008,7 +5008,7 @@
         "ingredients": [
           {
             "item": "Steel Beam",
-            "rate": 5
+            "rate": 10
           }
         ]
       }
@@ -5029,11 +5029,11 @@
         "ingredients": [
           {
             "item": "Bauxite",
-            "rate": 120
+            "rate": 210
           },
           {
             "item": "Water",
-            "rate": 180
+            "rate": 315
           }
         ]
       },
@@ -5048,7 +5048,7 @@
         "ingredients": [
           {
             "item": "Raw Quartz",
-            "rate": 22.5
+            "rate": 37.5
           }
         ]
       },
@@ -5063,11 +5063,11 @@
         "ingredients": [
           {
             "item": "Raw Quartz",
-            "rate": 22.5
+            "rate": 37.5
           },
           {
             "item": "Limestone",
-            "rate": 37.5
+            "rate": 67.5
           }
         ]
       },
@@ -5086,15 +5086,15 @@
         "ingredients": [
           {
             "item": "Dissolved Silica",
-            "rate": 120
+            "rate": 210
           },
           {
             "item": "Limestone",
-            "rate": 50
+            "rate": 90
           },
           {
             "item": "Water",
-            "rate": 100
+            "rate": 175
           }
         ]
       }
@@ -5111,19 +5111,19 @@
         "ingredients": [
           {
             "item": "Nuclear Pasta",
-            "rate": 1
+            "rate": 2
           },
           {
             "item": "Dark Matter Crystal",
-            "rate": 20
+            "rate": 35
           },
           {
             "item": "Iron Plate",
-            "rate": 100
+            "rate": 175
           },
           {
             "item": "Concrete",
-            "rate": 200
+            "rate": 350
           }
         ]
       }
@@ -5140,11 +5140,11 @@
         "ingredients": [
           {
             "item": "Reinforced Iron Plate",
-            "rate": 2
+            "rate": 4
           },
           {
             "item": "Rotor",
-            "rate": 2
+            "rate": 4
           }
         ]
       },
@@ -5159,15 +5159,15 @@
         "ingredients": [
           {
             "item": "Reinforced Iron Plate",
-            "rate": 2.5
+            "rate": 5
           },
           {
             "item": "Rotor",
-            "rate": 2.5
+            "rate": 5
           },
           {
             "item": "Plastic",
-            "rate": 7.5
+            "rate": 12.5
           }
         ]
       }
@@ -5184,11 +5184,11 @@
         "ingredients": [
           {
             "item": "Black Powder",
-            "rate": 20
+            "rate": 40
           },
           {
             "item": "Heavy Oil Residue",
-            "rate": 10
+            "rate": 17.5
           }
         ]
       }
@@ -5205,7 +5205,7 @@
         "ingredients": [
           {
             "item": "Biomass",
-            "rate": 120
+            "rate": 210
           }
         ]
       }
@@ -5223,11 +5223,11 @@
         "ingredients": [
           {
             "item": "Steel Pipe",
-            "rate": 15
+            "rate": 25
           },
           {
             "item": "Wire",
-            "rate": 40
+            "rate": 70
           }
         ]
       },
@@ -5242,11 +5242,11 @@
         "ingredients": [
           {
             "item": "Steel Pipe",
-            "rate": 16
+            "rate": 28
           },
           {
             "item": "Quickwire",
-            "rate": 60
+            "rate": 104
           }
         ]
       }
@@ -5264,7 +5264,7 @@
         "ingredients": [
           {
             "item": "Steel Ingot",
-            "rate": 60
+            "rate": 105
           }
         ]
       },
@@ -5279,7 +5279,7 @@
         "ingredients": [
           {
             "item": "Aluminum Ingot",
-            "rate": 22.5
+            "rate": 37.5
           }
         ]
       },
@@ -5294,11 +5294,11 @@
         "ingredients": [
           {
             "item": "Steel Ingot",
-            "rate": 120
+            "rate": 210
           },
           {
             "item": "Concrete",
-            "rate": 80
+            "rate": 140
           }
         ]
       }
@@ -5315,11 +5315,11 @@
         "ingredients": [
           {
             "item": "Iron Ore",
-            "rate": 45
+            "rate": 75
           },
           {
             "item": "Coal",
-            "rate": 45
+            "rate": 75
           }
         ]
       },
@@ -5334,11 +5334,11 @@
         "ingredients": [
           {
             "item": "Iron Ore",
-            "rate": 75
+            "rate": 130
           },
           {
             "item": "Petroleum Coke",
-            "rate": 75
+            "rate": 130
           }
         ]
       },
@@ -5353,11 +5353,11 @@
         "ingredients": [
           {
             "item": "Iron Ore",
-            "rate": 5
+            "rate": 10
           },
           {
             "item": "Compacted Coal",
-            "rate": 2.5
+            "rate": 5
           }
         ]
       },
@@ -5372,11 +5372,11 @@
         "ingredients": [
           {
             "item": "Iron Ingot",
-            "rate": 40
+            "rate": 80
           },
           {
             "item": "Coal",
-            "rate": 40
+            "rate": 80
           }
         ]
       }
@@ -5393,7 +5393,7 @@
         "ingredients": [
           {
             "item": "Steel Ingot",
-            "rate": 30
+            "rate": 50
           }
         ]
       },
@@ -5408,7 +5408,7 @@
         "ingredients": [
           {
             "item": "Iron Ingot",
-            "rate": 100
+            "rate": 175
           }
         ]
       },
@@ -5423,11 +5423,11 @@
         "ingredients": [
           {
             "item": "Steel Ingot",
-            "rate": 50
+            "rate": 90
           },
           {
             "item": "Concrete",
-            "rate": 30
+            "rate": 50
           }
         ]
       }
@@ -5444,11 +5444,11 @@
         "ingredients": [
           {
             "item": "Reanimated SAM",
-            "rate": 10
+            "rate": 20
           },
           {
             "item": "Coal",
-            "rate": 200
+            "rate": 350
           }
         ]
       },
@@ -5463,11 +5463,11 @@
         "ingredients": [
           {
             "item": "Reanimated SAM",
-            "rate": 10
+            "rate": 20
           },
           {
             "item": "Iron Ore",
-            "rate": 300
+            "rate": 530
           }
         ]
       }
@@ -5484,19 +5484,19 @@
         "ingredients": [
           {
             "item": "Computer",
-            "rate": 7.5
+            "rate": 13.125
           },
           {
             "item": "AI Limiter",
-            "rate": 3.75
+            "rate": 7.5
           },
           {
             "item": "High-Speed Connector",
-            "rate": 5.625
+            "rate": 9.375
           },
           {
             "item": "Plastic",
-            "rate": 52.5
+            "rate": 91.875
           }
         ]
       },
@@ -5511,11 +5511,11 @@
         "ingredients": [
           {
             "item": "Radio Control Unit",
-            "rate": 6
+            "rate": 12
           },
           {
             "item": "Cooling System",
-            "rate": 6
+            "rate": 12
           }
         ]
       },
@@ -5530,19 +5530,19 @@
         "ingredients": [
           {
             "item": "Computer",
-            "rate": 7.2
+            "rate": 12
           },
           {
             "item": "Electromagnetic Control Rod",
-            "rate": 2.4
+            "rate": 4.8
           },
           {
             "item": "Battery",
-            "rate": 24
+            "rate": 43.2
           },
           {
             "item": "Wire",
-            "rate": 60
+            "rate": 105.6
           }
         ]
       }
@@ -5563,19 +5563,19 @@
         "ingredients": [
           {
             "item": "Dark Matter Crystal",
-            "rate": 30
+            "rate": 55
           },
           {
             "item": "Crystal Oscillator",
-            "rate": 5
+            "rate": 10
           },
           {
             "item": "Alclad Aluminum Sheet",
-            "rate": 45
+            "rate": 80
           },
           {
             "item": "Excited Photonic Matter",
-            "rate": 125
+            "rate": 218.75
           }
         ]
       }
@@ -5592,19 +5592,19 @@
         "ingredients": [
           {
             "item": "Modular Engine",
-            "rate": 2.5
+            "rate": 4.5
           },
           {
             "item": "Turbo Motor",
-            "rate": 1
+            "rate": 2
           },
           {
             "item": "Cooling System",
-            "rate": 3
+            "rate": 5.5
           },
           {
             "item": "Fused Modular Frame",
-            "rate": 1
+            "rate": 2
           }
         ]
       }
@@ -5621,7 +5621,7 @@
         "ingredients": [
           {
             "item": "Diamonds",
-            "rate": 12
+            "rate": 24
           }
         ]
       }
@@ -5638,19 +5638,19 @@
         "ingredients": [
           {
             "item": "Cooling System",
-            "rate": 7.5
+            "rate": 13.125
           },
           {
             "item": "Radio Control Unit",
-            "rate": 3.75
-          },
-          {
-            "item": "Motor",
             "rate": 7.5
           },
           {
+            "item": "Motor",
+            "rate": 13.125
+          },
+          {
             "item": "Rubber",
-            "rate": 45
+            "rate": 78.75
           }
         ]
       },
@@ -5665,19 +5665,19 @@
         "ingredients": [
           {
             "item": "Motor",
-            "rate": 6.5625
+            "rate": 11.25
           },
           {
             "item": "Radio Control Unit",
-            "rate": 8.4375
+            "rate": 15
           },
           {
             "item": "Electromagnetic Control Rod",
-            "rate": 4.6875
+            "rate": 8.4375
           },
           {
             "item": "Rotor",
-            "rate": 6.5625
+            "rate": 11.25
           }
         ]
       },
@@ -5692,19 +5692,19 @@
         "ingredients": [
           {
             "item": "Motor",
-            "rate": 7.5
+            "rate": 13.125
           },
           {
             "item": "Pressure Conversion Cube",
-            "rate": 1.875
+            "rate": 3.75
           },
           {
             "item": "Packaged Nitrogen Gas",
-            "rate": 45
+            "rate": 78.75
           },
           {
             "item": "Stator",
-            "rate": 15
+            "rate": 26.25
           }
         ]
       }
@@ -5721,11 +5721,11 @@
         "ingredients": [
           {
             "item": "Reanimated SAM",
-            "rate": 10
+            "rate": 20
           },
           {
             "item": "Bauxite",
-            "rate": 480
+            "rate": 840
           }
         ]
       }
@@ -5742,15 +5742,15 @@
         "ingredients": [
           {
             "item": "Encased Uranium Cell",
-            "rate": 20
+            "rate": 35.2
           },
           {
             "item": "Encased Industrial Beam",
-            "rate": 1.2
+            "rate": 2
           },
           {
             "item": "Electromagnetic Control Rod",
-            "rate": 2
+            "rate": 3.6
           }
         ]
       },
@@ -5765,19 +5765,19 @@
         "ingredients": [
           {
             "item": "Encased Uranium Cell",
-            "rate": 20
+            "rate": 35
           },
           {
             "item": "Electromagnetic Control Rod",
-            "rate": 2
+            "rate": 3.6
           },
           {
             "item": "Crystal Oscillator",
-            "rate": 0.6
+            "rate": 1
           },
           {
             "item": "Rotor",
-            "rate": 2
+            "rate": 3.6
           }
         ]
       }
@@ -5815,11 +5815,11 @@
         "ingredients": [
           {
             "item": "Modular Frame",
-            "rate": 2.5
+            "rate": 5
           },
           {
             "item": "Steel Beam",
-            "rate": 30
+            "rate": 52.5
           }
         ]
       },
@@ -5834,15 +5834,15 @@
         "ingredients": [
           {
             "item": "Modular Frame",
-            "rate": 3.75
+            "rate": 7.5
           },
           {
             "item": "Steel Beam",
-            "rate": 22.5
+            "rate": 41.25
           },
           {
             "item": "Rubber",
-            "rate": 30
+            "rate": 52.5
           }
         ]
       }
@@ -5860,7 +5860,7 @@
         "ingredients": [
           {
             "item": "Copper Ingot",
-            "rate": 15
+            "rate": 30
           }
         ]
       },
@@ -5875,7 +5875,7 @@
         "ingredients": [
           {
             "item": "Caterium Ingot",
-            "rate": 15
+            "rate": 30
           }
         ]
       },
@@ -5890,11 +5890,11 @@
         "ingredients": [
           {
             "item": "Copper Ingot",
-            "rate": 12
+            "rate": 21
           },
           {
             "item": "Caterium Ingot",
-            "rate": 3
+            "rate": 6
           }
         ]
       },
@@ -5909,7 +5909,7 @@
         "ingredients": [
           {
             "item": "Iron Ingot",
-            "rate": 12.5
+            "rate": 22.5
           }
         ]
       }
@@ -6018,19 +6018,19 @@
         "ingredients": [
           {
             "item": "Magnetic Field Generator",
-            "rate": 4
+            "rate": 8
           },
           {
             "item": "Neural-Quantum Processor",
-            "rate": 4
+            "rate": 8
           },
           {
             "item": "Superposition Oscillator",
-            "rate": 4
+            "rate": 8
           },
           {
             "item": "Excited Photonic Matter",
-            "rate": 100
+            "rate": 175
           }
         ]
       },
@@ -6049,19 +6049,19 @@
         "ingredients": [
           {
             "item": "SAM Fluctuator",
-            "rate": 12.5
+            "rate": 22.5
           },
           {
             "item": "Power Shard",
-            "rate": 7.5
+            "rate": 12.5
           },
           {
             "item": "Superposition Oscillator",
-            "rate": 7.5
+            "rate": 12.5
           },
           {
             "item": "Excited Photonic Matter",
-            "rate": 60
+            "rate": 105
           }
         ]
       },
@@ -6076,7 +6076,7 @@
         "ingredients": [
           {
             "item": "Reanimated SAM",
-            "rate": 50
+            "rate": 90
           }
         ]
       },
@@ -6095,19 +6095,19 @@
         "ingredients": [
           {
             "item": "Ficsonium",
-            "rate": 5
+            "rate": 10
           },
           {
             "item": "Electromagnetic Control Rod",
-            "rate": 5
+            "rate": 10
           },
           {
             "item": "Ficsite Trigon",
-            "rate": 100
+            "rate": 175
           },
           {
             "item": "Excited Photonic Matter",
-            "rate": 50
+            "rate": 87.5
           }
         ]
       },
@@ -6126,19 +6126,19 @@
         "ingredients": [
           {
             "item": "Time Crystal",
-            "rate": 15
+            "rate": 27
           },
           {
             "item": "Supercomputer",
-            "rate": 3
+            "rate": 6
           },
           {
             "item": "Ficsite Trigon",
-            "rate": 45
+            "rate": 78
           },
           {
             "item": "Excited Photonic Matter",
-            "rate": 75
+            "rate": 131.25
           }
         ]
       },
@@ -6157,19 +6157,19 @@
         "ingredients": [
           {
             "item": "Dark Matter Crystal",
-            "rate": 30
+            "rate": 55
           },
           {
             "item": "Crystal Oscillator",
-            "rate": 5
+            "rate": 10
           },
           {
             "item": "Alclad Aluminum Sheet",
-            "rate": 45
+            "rate": 80
           },
           {
             "item": "Excited Photonic Matter",
-            "rate": 125
+            "rate": 218.75
           }
         ]
       },
@@ -6188,19 +6188,19 @@
         "ingredients": [
           {
             "item": "Time Crystal",
-            "rate": 10
+            "rate": 20
           },
           {
             "item": "Dark Matter Crystal",
-            "rate": 10
+            "rate": 20
           },
           {
             "item": "Quartz Crystal",
-            "rate": 60
+            "rate": 105
           },
           {
             "item": "Excited Photonic Matter",
-            "rate": 60
+            "rate": 105
           }
         ]
       }
@@ -6233,11 +6233,11 @@
         "ingredients": [
           {
             "item": "Rocket Fuel",
-            "rate": 40
+            "rate": 70
           },
           {
             "item": "Power Shard",
-            "rate": 2.5
+            "rate": 5
           }
         ]
       },
@@ -6275,11 +6275,11 @@
         "ingredients": [
           {
             "item": "Packaged Rocket Fuel",
-            "rate": 240
+            "rate": 420
           },
           {
             "item": "Dark Matter Crystal",
-            "rate": 80
+            "rate": 140
           }
         ]
       }
@@ -6296,11 +6296,11 @@
         "ingredients": [
           {
             "item": "Reanimated SAM",
-            "rate": 10
+            "rate": 20
           },
           {
             "item": "Bauxite",
-            "rate": 100
+            "rate": 180
           }
         ]
       },
@@ -6315,11 +6315,11 @@
         "ingredients": [
           {
             "item": "Reanimated SAM",
-            "rate": 10
+            "rate": 20
           },
           {
             "item": "Caterium Ore",
-            "rate": 120
+            "rate": 210
           }
         ]
       },
@@ -6360,11 +6360,11 @@
         "ingredients": [
           {
             "item": "Turbofuel",
-            "rate": 60
+            "rate": 105
           },
           {
             "item": "Nitric Acid",
-            "rate": 10
+            "rate": 17.5
           }
         ]
       },
@@ -6402,19 +6402,19 @@
         "ingredients": [
           {
             "item": "Fuel",
-            "rate": 100
+            "rate": 175
           },
           {
             "item": "Nitrogen Gas",
-            "rate": 75
+            "rate": 131.25
           },
           {
             "item": "Sulfur",
-            "rate": 100
+            "rate": 175
           },
           {
             "item": "Coal",
-            "rate": 50
+            "rate": 100
           }
         ]
       }
@@ -6435,11 +6435,11 @@
         "ingredients": [
           {
             "item": "Bauxite",
-            "rate": 120
+            "rate": 210
           },
           {
             "item": "Water",
-            "rate": 180
+            "rate": 315
           }
         ]
       },
@@ -6473,11 +6473,11 @@
         "ingredients": [
           {
             "item": "Bauxite",
-            "rate": 200
+            "rate": 360
           },
           {
             "item": "Water",
-            "rate": 200
+            "rate": 350
           }
         ]
       }
@@ -6498,11 +6498,11 @@
         "ingredients": [
           {
             "item": "Raw Quartz",
-            "rate": 120
+            "rate": 210
           },
           {
             "item": "Nitric Acid",
-            "rate": 10
+            "rate": 17.5
           }
         ]
       }
@@ -6523,7 +6523,7 @@
         "ingredients": [
           {
             "item": "Crude Oil",
-            "rate": 60
+            "rate": 105
           }
         ]
       },
@@ -6538,7 +6538,7 @@
         "ingredients": [
           {
             "item": "Heavy Oil Residue",
-            "rate": 60
+            "rate": 105
           }
         ]
       },
@@ -6572,11 +6572,11 @@
         "ingredients": [
           {
             "item": "Heavy Oil Residue",
-            "rate": 50
+            "rate": 87.5
           },
           {
             "item": "Water",
-            "rate": 100
+            "rate": 175
           }
         ]
       }
@@ -6597,7 +6597,7 @@
         "ingredients": [
           {
             "item": "Crude Oil",
-            "rate": 30
+            "rate": 52.5
           }
         ]
       },
@@ -6616,7 +6616,7 @@
         "ingredients": [
           {
             "item": "Crude Oil",
-            "rate": 30
+            "rate": 52.5
           }
         ]
       },
@@ -6654,7 +6654,7 @@
         "ingredients": [
           {
             "item": "Crude Oil",
-            "rate": 30
+            "rate": 52.5
           }
         ]
       },
@@ -6673,7 +6673,7 @@
         "ingredients": [
           {
             "item": "Crude Oil",
-            "rate": 60
+            "rate": 105
           }
         ]
       }
@@ -6690,11 +6690,11 @@
         "ingredients": [
           {
             "item": "Solid Biofuel",
-            "rate": 90
+            "rate": 165
           },
           {
             "item": "Water",
-            "rate": 45
+            "rate": 78.75
           }
         ]
       },
@@ -6730,15 +6730,15 @@
         "ingredients": [
           {
             "item": "Nitrogen Gas",
-            "rate": 120
+            "rate": 210
           },
           {
             "item": "Water",
-            "rate": 30
+            "rate": 52.5
           },
           {
             "item": "Iron Plate",
-            "rate": 10
+            "rate": 20
           }
         ]
       },
@@ -6778,15 +6778,15 @@
         "ingredients": [
           {
             "item": "Uranium",
-            "rate": 50
+            "rate": 90
           },
           {
             "item": "Concrete",
-            "rate": 15
+            "rate": 25
           },
           {
             "item": "Sulfuric Acid",
-            "rate": 40
+            "rate": 70
           }
         ]
       },
@@ -6801,11 +6801,11 @@
         "ingredients": [
           {
             "item": "Sulfur",
-            "rate": 50
+            "rate": 90
           },
           {
             "item": "Water",
-            "rate": 50
+            "rate": 87.5
           }
         ]
       },
@@ -6841,11 +6841,11 @@
         "ingredients": [
           {
             "item": "Fuel",
-            "rate": 22.5
+            "rate": 39.375
           },
           {
             "item": "Compacted Coal",
-            "rate": 15
+            "rate": 26.25
           }
         ]
       },
@@ -6879,19 +6879,19 @@
         "ingredients": [
           {
             "item": "Fuel",
-            "rate": 15
+            "rate": 26.25
           },
           {
             "item": "Heavy Oil Residue",
-            "rate": 30
+            "rate": 52.5
           },
           {
             "item": "Sulfur",
-            "rate": 22.5
+            "rate": 37.5
           },
           {
             "item": "Petroleum Coke",
-            "rate": 22.5
+            "rate": 37.5
           }
         ]
       },
@@ -6906,11 +6906,11 @@
         "ingredients": [
           {
             "item": "Heavy Oil Residue",
-            "rate": 37.5
+            "rate": 65.625
           },
           {
             "item": "Compacted Coal",
-            "rate": 30
+            "rate": 52.5
           }
         ]
       }
@@ -6931,11 +6931,11 @@
         "ingredients": [
           {
             "item": "Alumina Solution",
-            "rate": 240
+            "rate": 420
           },
           {
             "item": "Coal",
-            "rate": 120
+            "rate": 240
           }
         ]
       },
@@ -6954,15 +6954,15 @@
         "ingredients": [
           {
             "item": "Sulfuric Acid",
-            "rate": 50
+            "rate": 87.5
           },
           {
             "item": "Alumina Solution",
-            "rate": 40
+            "rate": 70
           },
           {
             "item": "Aluminum Casing",
-            "rate": 20
+            "rate": 40
           }
         ]
       },
@@ -6981,19 +6981,19 @@
         "ingredients": [
           {
             "item": "Uranium Waste",
-            "rate": 37.5
+            "rate": 65
           },
           {
             "item": "Silica",
-            "rate": 25
+            "rate": 45
           },
           {
             "item": "Nitric Acid",
-            "rate": 15
+            "rate": 26.25
           },
           {
             "item": "Sulfuric Acid",
-            "rate": 15
+            "rate": 26.25
           }
         ]
       },
@@ -7031,15 +7031,15 @@
         "ingredients": [
           {
             "item": "Dissolved Silica",
-            "rate": 120
+            "rate": 210
           },
           {
             "item": "Limestone",
-            "rate": 50
+            "rate": 90
           },
           {
             "item": "Water",
-            "rate": 100
+            "rate": 175
           }
         ]
       },
@@ -7058,11 +7058,11 @@
         "ingredients": [
           {
             "item": "Alumina Solution",
-            "rate": 180
+            "rate": 315
           },
           {
             "item": "Petroleum Coke",
-            "rate": 60
+            "rate": 105
           }
         ]
       },
@@ -7081,19 +7081,19 @@
         "ingredients": [
           {
             "item": "Uranium",
-            "rate": 25
+            "rate": 45
           },
           {
             "item": "Uranium Waste",
-            "rate": 25
+            "rate": 45
           },
           {
             "item": "Nitric Acid",
-            "rate": 15
+            "rate": 26.25
           },
           {
             "item": "Sulfuric Acid",
-            "rate": 25
+            "rate": 43.75
           }
         ]
       },
@@ -7112,19 +7112,19 @@
         "ingredients": [
           {
             "item": "Bauxite",
-            "rate": 150
+            "rate": 260
           },
           {
             "item": "Coal",
-            "rate": 100
+            "rate": 180
           },
           {
             "item": "Sulfuric Acid",
-            "rate": 50
+            "rate": 87.5
           },
           {
             "item": "Water",
-            "rate": 60
+            "rate": 105
           }
         ]
       }

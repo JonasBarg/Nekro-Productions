@@ -1,6 +1,6 @@
 {
   "multiplier": 0.75,
-  "generatedAt": "2026-08-08T13:44:59.349Z",
+  "generatedAt": "2026-12-26T07:38:12.913Z",
   "data": {
     "Adaptive Control Unit": [
       {
@@ -1032,36 +1032,6 @@
     ],
     "Coal": [
       {
-        "name": "Biocoal",
-        "products": [
-          {
-            "item": "Coal",
-            "rate": 45
-          }
-        ],
-        "ingredients": [
-          {
-            "item": "Biomass",
-            "rate": 30
-          }
-        ]
-      },
-      {
-        "name": "Charcoal",
-        "products": [
-          {
-            "item": "Coal",
-            "rate": 150
-          }
-        ],
-        "ingredients": [
-          {
-            "item": "Wood",
-            "rate": 15
-          }
-        ]
-      },
-      {
         "name": "Coal (Iron)",
         "products": [
           {
@@ -1096,6 +1066,36 @@
           {
             "item": "Limestone",
             "rate": 270
+          }
+        ]
+      },
+      {
+        "name": "Alt: Biocoal",
+        "products": [
+          {
+            "item": "Coal",
+            "rate": 45
+          }
+        ],
+        "ingredients": [
+          {
+            "item": "Biomass",
+            "rate": 30
+          }
+        ]
+      },
+      {
+        "name": "Alt: Charcoal",
+        "products": [
+          {
+            "item": "Coal",
+            "rate": 150
+          }
+        ],
+        "ingredients": [
+          {
+            "item": "Wood",
+            "rate": 15
           }
         ]
       }

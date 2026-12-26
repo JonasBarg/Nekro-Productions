@@ -1,6 +1,12 @@
 import data from './gameData.json';
-import recipesFile1 from './recipes_1.json';
-import recipesFile075 from './recipes_0_75.json';
+import recipesFile025 from '../../tools/recipes/recipes_0_25.json';
+import recipesFile05 from '../../tools/recipes/recipes_0_5.json';
+import recipesFile075 from '../../tools/recipes/recipes_0_75.json';
+import recipesFile1 from '../../tools/recipes/recipes_1.json';
+import recipesFile125 from '../../tools/recipes/recipes_1_25.json';
+import recipesFile15 from '../../tools/recipes/recipes_1_5.json';
+import recipesFile175 from '../../tools/recipes/recipes_1_75.json';
+import recipesFile2 from '../../tools/recipes/recipes_2.json';
 import type { GameData, Item, Building, Recipe } from './types';
 
 const typed = data as GameData;
@@ -51,11 +57,23 @@ function convertRecipes(raw: RawRecipesFile): Recipe[] {
   return out;
 }
 
-const raw1 = recipesFile1 as unknown as RawRecipesFile;
+const raw025 = recipesFile025 as unknown as RawRecipesFile;
+const raw05 = recipesFile05 as unknown as RawRecipesFile;
 const raw075 = recipesFile075 as unknown as RawRecipesFile;
+const raw1 = recipesFile1 as unknown as RawRecipesFile;
+const raw125 = recipesFile125 as unknown as RawRecipesFile;
+const raw15 = recipesFile15 as unknown as RawRecipesFile;
+const raw175 = recipesFile175 as unknown as RawRecipesFile;
+const raw2 = recipesFile2 as unknown as RawRecipesFile;
 const convertedRecipesByVariant: Record<string, Recipe[]> = {
-  '1.0': convertRecipes(raw1),
+  '0.25': convertRecipes(raw025),
+  '0.5': convertRecipes(raw05),
   '0.75': convertRecipes(raw075),
+  '1.0': convertRecipes(raw1),
+  '1.25': convertRecipes(raw125),
+  '1.5': convertRecipes(raw15),
+  '1.75': convertRecipes(raw175),
+  '2.0': convertRecipes(raw2),
 };
 
 let currentVariant = '1.0';
