@@ -8,7 +8,7 @@ function trimFixed(value: number, digits: number): string {
 
 function formatNumericRate(value: number, exact: boolean): string {
   const normalized = Math.abs(value) < 1e-9 ? 0 : value;
-  if (exact) return trimFixed(normalized, 4);
+  if (exact) return normalized > 0 && normalized < 0.01 ? '<0.01' : trimFixed(normalized, 2);
   if (Math.abs(normalized) >= 1000) return trimFixed(normalized, 0);
   return trimFixed(normalized, normalized < 10 ? 2 : 1);
 }

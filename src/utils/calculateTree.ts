@@ -15,6 +15,8 @@ export type TreeNode = {
   power: number; // MW
   isRaw: boolean;
   isTarget: boolean;
+  isStocked?: boolean;
+  isLoop?: boolean; // tree mode: repeats an item further up the same branch
   clock: number;
   ingredients: Array<{ itemId: string; rate: number }>;
 };
@@ -36,6 +38,7 @@ export type TreeInput = {
   targetRate: number; // per minute
   recipePrefs: Record<string, string>; // itemId -> recipeId
   clockPrefs: ClockMap; // recipeId -> load
+  stockedItems: string[]; // already available, so never produced
 };
 
 // Resolve the chosen recipe for an item: prefer explicit preference if valid, else default.
@@ -53,6 +56,7 @@ function resolveRecipe(itemId: string, recipePrefs: Record<string, string>): Rec
 
 export function calculateTree(input: TreeInput): TreeResult {
   const { targetItemId, targetRate, recipePrefs, clockPrefs } = input;
+  const stocked = new Set(input.stockedItems);
   const target = getItem(targetItemId);
   if (!target) {
     return emptyResult('Item not found.');
@@ -70,7 +74,7 @@ export function calculateTree(input: TreeInput): TreeResult {
     if (visited.has(id)) continue;
     visited.add(id);
 
-    const recipe = resolveRecipe(id, recipePrefs);
+    const recipe = stocked.has(id) || isRawItem(id) ? undefined : resolveRecipe(id, recipePrefs);
     chosenRecipe.set(id, recipe);
 
     if (!recipe) continue;
@@ -95,8 +99,21 @@ export function calculateTree(input: TreeInput): TreeResult {
   for (const id of visited) visit(id);
   order.reverse();
 
-  const demand = new Map<string, number>();
-  demand.set(targetItemId, targetRate);
+  // demand = target + what all consumers need; iterated because recipes can feed each other in loops
+  let demand = new Map<string, number>([[targetItemId, targetRate]]);
+  let settled = false;
+  for (let pass = 0; pass < 2000 && !settled; pass++) {
+    const next = new Map<string, number>([[targetItemId, targetRate]]);
+    for (const id of order) {
+      const recipe = chosenRecipe.get(id);
+      if (!recipe) continue;
+      const runs = (demand.get(id) ?? 0) / recipe.products[0].amount;
+      for (const ing of recipe.ingredients) next.set(ing.id, (next.get(ing.id) ?? 0) + runs * ing.amount);
+    }
+    settled = [...next].every(([id, v]) => Math.abs(v - (demand.get(id) ?? 0)) <= 1e-9 * Math.max(1, v));
+    demand = next;
+  }
+  if (!settled) return emptyResult('These recipes form a loop that can never supply itself. Pick a different recipe.');
 
   const nodes = new Map<string, TreeNode>();
   const byproductTotals = new Map<string, number>();
@@ -107,8 +124,9 @@ export function calculateTree(input: TreeInput): TreeResult {
   for (const id of order) {
     const item = getItem(id) ?? ({ id, name: id, slug: id, icon: '', isFluid: false, category: 'intermediate', isRaw: false } as Item);
     const recipe = chosenRecipe.get(id);
-    const isRaw = !recipe || isRawItem(id);
+    const isRaw = !recipe;
     const d = demand.get(id) ?? 0;
+    const isStocked = stocked.has(id);
 
     if (isRaw || !recipe) {
       nodes.set(id, {
@@ -120,8 +138,9 @@ export function calculateTree(input: TreeInput): TreeResult {
         machines: 0,
         building: 'Resource',
         power: 0,
-        isRaw: true,
+        isRaw: isStocked ? isRawItem(id) : true,
         isTarget: id === targetItemId,
+        isStocked,
         clock: 1,
         ingredients: [],
       });
@@ -139,7 +158,6 @@ export function calculateTree(input: TreeInput): TreeResult {
       const ing = recipe.ingredients[idx];
       const rate = m * ingredientRatePerMin(recipe, idx) * load;
       ingredients.push({ itemId: ing.id, rate });
-      demand.set(ing.id, (demand.get(ing.id) ?? 0) + rate);
     }
 
     for (const bp of byproductRates(recipe, load)) {
@@ -182,7 +200,7 @@ export function calculateTree(input: TreeInput): TreeResult {
     if (rate > 0.000001) byproducts.push({ itemId: id, rate });
   }
   for (const [id, rate] of demand) {
-    if (rate > 0.000001 && isRawItem(id) && nodes.get(id)?.isRaw) {
+    if (rate > 0.000001 && !chosenRecipe.get(id) && !stocked.has(id)) {
       rawResources.push({ itemId: id, rate });
     }
   }

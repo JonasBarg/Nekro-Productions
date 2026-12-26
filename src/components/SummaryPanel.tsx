@@ -43,7 +43,7 @@ export default function SummaryPanel() {
   }, [tree]);
 
   return (
-    <aside className="flex w-full flex-col gap-4">
+    <aside className="flex w-full flex-col gap-4 lg:max-h-[50%] lg:shrink-0 lg:overflow-y-auto">
       <Card title="Raw resources" icon={<Package className="h-4 w-4 text-raw" />}>
         {summary.raw.length === 0 ? (
           <p className="text-xs text-text-secondary">No raw resources required.</p>

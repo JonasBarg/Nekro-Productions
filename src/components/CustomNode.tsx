@@ -55,7 +55,8 @@ export default function CustomNode({ data }: NodeProps<ItemNode>) {
   return (
     <div
       style={targetStyle}
-      className={`relative flex flex-col gap-0.5 rounded-xl border-2 ${color} ${bg} px-3.5 py-2.5 text-sm shadow-sm transition-all w-[160px] ${targetHighlight}`}
+      className={`relative flex h-[80px] w-[190px] flex-col justify-center gap-0.5 rounded-xl border-2 ${color} ${bg} px-3 text-sm shadow-sm transition-all ${targetHighlight} ${node.isStocked ? 'border-dashed opacity-60' : ''}`}
+      title={node.isByproduct ? undefined : node.isStocked ? 'Double-click to produce again' : 'Double-click to mark as in stock'}
     >
       <Handle
         type="target"
@@ -70,7 +71,7 @@ export default function CustomNode({ data }: NodeProps<ItemNode>) {
 
       <div className="flex items-center gap-2">
         <span
-          className="truncate font-medium"
+          className="line-clamp-2 break-words font-medium leading-4"
           title={item.name}
           style={node.isTarget ? { color: 'var(--color-product)' } : undefined}
         >
@@ -80,6 +81,8 @@ export default function CustomNode({ data }: NodeProps<ItemNode>) {
 
       <div className="mt-1">
         <span className="font-semibold text-text-primary">{formatRate(node.rate, item, true)}</span>
+        {node.isStocked && <span className="ml-2 text-xs text-accent">In stock</span>}
+        {node.isLoop && <span className="ml-2 text-xs text-alt">Loop</span>}
       </div>
     </div>
   );

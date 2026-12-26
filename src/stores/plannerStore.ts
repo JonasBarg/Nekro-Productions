@@ -14,6 +14,7 @@ export type PlannerState = {
   targetRate: number;
   recipePrefs: Record<string, string>;
   clockPrefs: Record<string, number>;
+  stockedItems: string[];
   recipeVariant: string;
 };
 
@@ -27,6 +28,8 @@ export type PlannerActions = {
   resetAllClocks: () => void;
   resetRecipe: (itemId: string) => void;
   resetRecipes: () => void;
+  toggleStocked: (itemId: string) => void;
+  resetStocked: () => void;
 };
 
 export type PlannerStore = PlannerState & PlannerActions;
@@ -41,9 +44,11 @@ export const usePlannerStore = create<PlannerStore>()(
     targetRate: DEFAULT_RATE,
     recipePrefs: {},
     clockPrefs: {},
+    stockedItems: [],
     recipeVariant: getRecipeVariant(),
-    setTarget: (itemId) => set({ targetItemId: itemId }),
-    setRate: (rate) => set({ targetRate: rate }),
+    setTarget: (itemId) =>
+      set((s) => ({ targetItemId: itemId, stockedItems: itemId === s.targetItemId ? s.stockedItems : [] })),
+    setRate: (rate) => set({ targetRate: Math.max(0, rate) }),
     setRecipe: (itemId, recipeId) =>
       set((s) => ({ recipePrefs: { ...s.recipePrefs, [itemId]: recipeId } })),
     setVariant: (variant: string) => {
@@ -56,6 +61,13 @@ export const usePlannerStore = create<PlannerStore>()(
     resetAllClocks: () => set({ clockPrefs: {} }),
     resetRecipe: (itemId) => set((s) => ({ recipePrefs: omit(s.recipePrefs, itemId) })),
     resetRecipes: () => set({ recipePrefs: {} }),
+    toggleStocked: (itemId) =>
+      set((s) => ({
+        stockedItems: s.stockedItems.includes(itemId)
+          ? s.stockedItems.filter((id) => id !== itemId)
+          : [...s.stockedItems, itemId],
+      })),
+    resetStocked: () => set({ stockedItems: [] }),
   }))
 );
 
@@ -74,11 +86,12 @@ export function useTree(): TreeResult {
   const targetRate = usePlannerStore((s) => s.targetRate);
   const recipePrefs = usePlannerStore((s) => s.recipePrefs);
   const clockPrefs = usePlannerStore((s) => s.clockPrefs);
+  const stockedItems = usePlannerStore((s) => s.stockedItems);
   const recipeVariant = usePlannerStore((s) => s.recipeVariant);
 
   return useMemo(
-    () => computeTree({ targetItemId, targetRate, recipePrefs, clockPrefs }),
-    [targetItemId, targetRate, recipePrefs, clockPrefs, recipeVariant]
+    () => computeTree({ targetItemId, targetRate, recipePrefs, clockPrefs, stockedItems }),
+    [targetItemId, targetRate, recipePrefs, clockPrefs, stockedItems, recipeVariant]
   );
 }
 
@@ -116,5 +129,6 @@ function computeTree(state: Omit<PlannerState, 'recipeVariant'>): TreeResult {
     targetRate: state.targetRate,
     recipePrefs: state.recipePrefs,
     clockPrefs: state.clockPrefs,
+    stockedItems: state.stockedItems,
   });
 }

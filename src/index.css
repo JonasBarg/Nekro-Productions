@@ -24,6 +24,31 @@
 }
 
 @layer base {
+  :root {
+    color-scheme: dark;
+  }
+  /* Chrome ignores ::-webkit-scrollbar once these are set, so they are Firefox-only */
+  @supports not selector(::-webkit-scrollbar) {
+    * {
+      scrollbar-width: thin;
+      scrollbar-color: var(--color-border) transparent;
+    }
+  }
+  ::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+  }
+  ::-webkit-scrollbar-track,
+  ::-webkit-scrollbar-corner {
+    background: transparent;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: var(--color-border);
+    border-radius: 999px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: var(--color-accent);
+  }
   html {
     scroll-behavior: smooth;
   }
@@ -48,15 +73,10 @@
 /* React Flow default edge styling for the dark theme */
 @layer components {
   .react-flow__edge-path {
-    stroke: #4a505b;
+    stroke: #6b7280;
+    stroke-width: 1.5;
   }
   .react-flow__edge-text__label {
     fill: #9aa0a8;
-  }
-  .react-flow__minimap-mask {
-    fill: #0b0c10;
-  }
-  .react-flow__minimap-node {
-    /* leave node fill unset so `MiniMap.nodeColor` controls each node's color */
   }
 }

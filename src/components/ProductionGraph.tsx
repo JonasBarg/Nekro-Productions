@@ -1,29 +1,32 @@
 import { useEffect, useRef, useState, useCallback } from 'react';
 import {
   ReactFlow,
-  Controls,
   Background,
-  MiniMap,
   Panel,
   applyNodeChanges,
   applyEdgeChanges,
   type Node,
   type Edge,
   type NodeTypes,
+  type EdgeTypes,
   type OnNodesChange,
   type OnEdgesChange,
   type ReactFlowInstance,
 } from '@xyflow/react';
 import '@xyflow/react/dist/style.css';
 import CustomNode, { type GraphTreeNode } from './CustomNode';
-import { layoutGraph } from '../utils/layoutGraph';
+import RoutedEdge from './RoutedEdge';
+import { layoutGraph, centeredViewport } from '../utils/layoutGraph';
 import { formatRate } from '../utils/formatters';
-import { useTree } from '../stores/plannerStore';
+import { useTree, usePlannerStore } from '../stores/plannerStore';
 import { getItem } from '../data';
 import { byproductRates } from '../utils/rates';
 import type { TreeResult, TreeNode } from '../utils/calculateTree';
 
 type GraphNode = Node<{ tree: GraphTreeNode }, 'itemNode'>;
+
+const EDGE_LABEL = { fill: '#d1d5db', fontSize: 14 };
+const BYPRODUCT_LABEL = { fill: '#c4b5fd', fontSize: 14 };
 
 function buildFromTree(tree: TreeResult, treeMode = false): { nodes: GraphNode[]; edges: Edge[] } {
   const EPS = 1e-6;
@@ -51,8 +54,8 @@ function buildFromTree(tree: TreeResult, treeMode = false): { nodes: GraphNode[]
           target: flow.to,
           label: formatRate(flow.rate, fromItem, true),
           animated: isFluid,
-          style: { stroke: isFluid ? '#38bdf8' : '#4a505b' },
-          labelStyle: { fill: '#9aa0a8', fontSize: 11 },
+          style: { stroke: isFluid ? '#38bdf8' : '#6b7280' },
+          labelStyle: EDGE_LABEL,
           data: { rate: flow.rate },
         };
       });
@@ -102,31 +105,13 @@ function buildFromTree(tree: TreeResult, treeMode = false): { nodes: GraphNode[]
           label: formatRate(rate, item, true),
           animated: false,
           style: { stroke: '#a78bfa' },
-          labelStyle: { fill: '#a78bfa', fontSize: 11 },
+          labelStyle: BYPRODUCT_LABEL,
           data: { rate },
         });
       }
     }
 
-    const edgeMap = new Map<string, Edge>();
-    for (const edge of edges) {
-      const a = edge.source as string;
-      const b = edge.target as string;
-      const key = a < b ? `${a}<->${b}` : `${b}<->${a}`;
-      const existing = edgeMap.get(key);
-      if (!existing) {
-        edgeMap.set(key, edge);
-        continue;
-      }
-
-      const existingRate = (existing.data as { rate?: number } | undefined)?.rate ?? 0;
-      const edgeRate = (edge.data as { rate?: number } | undefined)?.rate ?? 0;
-      if (edgeRate > existingRate) {
-        edgeMap.set(key, edge);
-      }
-    }
-
-    return { nodes, edges: [...edgeMap.values()] };
+    return { nodes, edges };
   }
 
   // treeMode: expand the aggregated tree into a true tree where each use of an item is a separate node
@@ -168,7 +153,7 @@ function buildFromTree(tree: TreeResult, treeMode = false): { nodes: GraphNode[]
   ): string => {
     if (path.has(itemId)) {
       const fallback = nodeMapByItem.get(itemId);
-      return fallback ? nodeForItem({ ...fallback, isTarget: false }) : `${itemId}#${uid++}`;
+      return fallback ? nodeForItem({ ...fallback, isLoop: true }, false, requiredRate) : `${itemId}#${uid++}`;
     }
     const tnode = nodeMapByItem.get(itemId);
     if (!tnode) {
@@ -194,8 +179,8 @@ function buildFromTree(tree: TreeResult, treeMode = false): { nodes: GraphNode[]
         target: curId,
         label: formatRate(childRequiredRate, fromItem, true),
         animated: isFluid,
-        style: { stroke: isFluid ? '#38bdf8' : '#4a505b' },
-        labelStyle: { fill: '#9aa0a8', fontSize: 11 },
+        style: { stroke: isFluid ? '#38bdf8' : '#6b7280' },
+        labelStyle: EDGE_LABEL,
         data: { rate: childRequiredRate },
       });
     }
@@ -242,7 +227,7 @@ function buildFromTree(tree: TreeResult, treeMode = false): { nodes: GraphNode[]
           label: formatRate(byprodRate, bpItem, true),
           animated: false,
           style: { stroke: '#a78bfa' },
-          labelStyle: { fill: '#a78bfa', fontSize: 11 },
+          labelStyle: BYPRODUCT_LABEL,
           data: { rate: byprodRate },
         });
       }
@@ -256,35 +241,58 @@ function buildFromTree(tree: TreeResult, treeMode = false): { nodes: GraphNode[]
   return { nodes, edges };
 }
 
-function miniNodeColor(node: Node) {
-  const tree = node.data?.tree as GraphTreeNode | undefined;
-  if (tree?.isTarget) return 'var(--color-product)';
-  const item = getItem(tree?.itemId ?? (node.id as string));
-  if (!item) return 'var(--color-accent)';
-
-  // Priority: target > raw/source > byproduct > intermediate/other
-  if (tree?.isRaw) {
-    return item.isFluid ? 'var(--color-fluid)' : 'var(--color-raw)';
-  }
-  if (tree?.isByproduct) return 'var(--color-alt)';
-
-  // Fluids that are produced/intermediate should be shown as intermediate (grey)
-  if (item.isFluid) return 'var(--color-text-secondary)';
-
-  return 'var(--color-text-secondary)';
+// after a relayout, shift the view so the node the user was working with stays put on screen
+function keepInPlace(instance: ReactFlowInstance, nextNodes: Node[], anchorId: string | null) {
+  const previous = instance.getNodes();
+  const isTarget = (n: Node) => (n.data.tree as GraphTreeNode).isTarget;
+  const before = previous.find((n) => n.id === anchorId) ?? previous.find(isTarget);
+  const after = nextNodes.find((n) => n.id === before?.id) ?? nextNodes.find(isTarget);
+  if (!before || !after) return;
+  const { x, y, zoom } = instance.getViewport();
+  instance.setViewport({
+    x: x + (before.position.x - after.position.x) * zoom,
+    y: y + (before.position.y - after.position.y) * zoom,
+    zoom,
+  });
 }
 
 const nodeTypes: NodeTypes = {
   itemNode: CustomNode,
 };
 
+const edgeTypes: EdgeTypes = {
+  routed: RoutedEdge,
+};
+
 export default function ProductionGraph() {
   const tree = useTree();
+  const toggleStocked = usePlannerStore((s) => s.toggleStocked);
+  const resetStocked = usePlannerStore((s) => s.resetStocked);
+  const stockedCount = usePlannerStore((s) => s.stockedItems.length);
   const [rfNodes, setRfNodes] = useState<Node[]>([]);
   const [rfEdges, setRfEdges] = useState<Edge[]>([]);
   const [layoutKey, setLayoutKey] = useState(0);
   const [treeMode, setTreeMode] = useState(false);
   const instanceRef = useRef<ReactFlowInstance | null>(null);
+  const containerRef = useRef<HTMLDivElement>(null);
+  // moved: the user panned or zoomed, so updates must not re-fit the view
+  const viewRef = useRef<{ key: string; moved: boolean; anchor: string | null }>({ key: '', moved: false, anchor: null });
+  const resetRecipes = usePlannerStore((s) => s.resetRecipes);
+  const hasRecipePrefs = usePlannerStore((s) => Object.keys(s.recipePrefs).length > 0);
+
+  const fit = useCallback(() => {
+    const instance = instanceRef.current;
+    const container = containerRef.current;
+    if (!instance || !container || instance.getNodes().length === 0) return;
+    const origin = container.getBoundingClientRect();
+    const overlays = [...container.querySelectorAll('.react-flow__panel')].map((panel) => {
+      const r = panel.getBoundingClientRect();
+      return { left: r.left - origin.left, top: r.top - origin.top, right: r.right - origin.left, bottom: r.bottom - origin.top };
+    });
+    instance.setViewport(
+      centeredViewport(instance.getNodes(), instance.getEdges(), container.clientWidth, container.clientHeight, overlays)
+    );
+  }, []);
 
   const onNodesChange = useCallback<OnNodesChange>(
     (changes) => setRfNodes((nodes) => applyNodeChanges(changes, nodes)),
@@ -296,66 +304,94 @@ export default function ProductionGraph() {
   );
 
   useEffect(() => {
+    const view = viewRef.current;
     if (!tree || tree.nodes.length === 0) {
       setRfNodes([]);
       setRfEdges([]);
+      view.key = '';
       return;
     }
     const { nodes, edges } = buildFromTree(tree, treeMode);
-    const laidOut = layoutGraph(nodes, edges, 'LR');
+    const laidOut = layoutGraph(nodes, edges);
     setRfNodes(laidOut.nodes);
     setRfEdges(laidOut.edges);
-    setLayoutKey((key) => key + 1);
+
+    // a new target or mode is a new graph; anything else keeps the view the user chose
+    const key = `${tree.nodes.find((n) => n.isTarget)?.itemId}|${treeMode}`;
+    if (key !== view.key) view.moved = false;
+    view.key = key;
+    if (view.moved && instanceRef.current) keepInPlace(instanceRef.current, laidOut.nodes, view.anchor);
+    else setLayoutKey((k) => k + 1);
+    view.anchor = null;
   }, [tree, treeMode]);
 
   useEffect(() => {
-    const frame = requestAnimationFrame(() => instanceRef.current?.fitView({ padding: 0.2 }));
+    const frame = requestAnimationFrame(fit);
     return () => cancelAnimationFrame(frame);
-  }, [layoutKey]);
+  }, [layoutKey, fit]);
 
   const empty = !tree || tree.nodes.length === 0;
 
   return (
     <div
-      className={`relative w-full overflow-hidden rounded-xl border border-border bg-bg-panel ${empty ? 'h-96' : 'h-[76vh]'}`}
+      ref={containerRef}
+      className={`relative w-full overflow-hidden rounded-xl border border-border bg-bg-panel lg:h-auto lg:min-h-0 lg:flex-1 ${empty ? 'h-96' : 'h-[76vh]'}`}
     >
       {empty ? (
-        <EmptyState error={tree?.error} />
+        <EmptyState error={tree?.error} onReset={hasRecipePrefs ? resetRecipes : undefined} />
       ) : (
         <ReactFlow
           nodeTypes={nodeTypes}
+          edgeTypes={edgeTypes}
           nodes={rfNodes}
           edges={rfEdges}
           onNodesChange={onNodesChange}
           onEdgesChange={onEdgesChange}
+          onNodeDoubleClick={(_event, node) => {
+            const data = node.data.tree as GraphTreeNode;
+            if (data.isByproduct) return;
+            viewRef.current.anchor = node.id;
+            toggleStocked(data.itemId);
+          }}
+          onMove={(event) => {
+            if (event) viewRef.current.moved = true;
+          }}
+          zoomOnDoubleClick={false}
           onInit={(instance: ReactFlowInstance) => {
             instanceRef.current = instance;
+            fit();
           }}
-          fitView
+          minZoom={0.05}
           colorMode="dark"
           proOptions={{ hideAttribution: true }}
         >
           <Background gap={[20, 20]} color="#2e3138" />
-          <MiniMap nodeColor={miniNodeColor} maskColor="rgba(11,12,16,0.65)" pannable position="top-right" />
-          <Controls position="bottom-right" />
           <Panel position="bottom-left">
             <button
               type="button"
-              onClick={() => instanceRef.current?.fitView({ padding: 0.2 })}
-              className="rounded-md border border-border bg-bg-card px-2.5 py-1 text-xs text-text-secondary hover:bg-border hover:text-text-primary"
+              onClick={() => setTreeMode((v) => !v)}
+              className={`rounded-md border border-border px-2.5 py-1 text-xs ${treeMode ? 'text-white' : 'bg-bg-card text-text-secondary'} hover:bg-border hover:text-text-primary`}
+              style={treeMode ? { backgroundColor: 'var(--color-tree-toggle)' } : undefined}
+            >
+              {treeMode ? 'Tree: ON' : 'Tree: OFF'}
+            </button>
+            <button
+              type="button"
+              onClick={() => {
+                viewRef.current.moved = false;
+                fit();
+              }}
+              className="ml-2 rounded-md border border-border bg-bg-card px-2.5 py-1 text-xs text-text-secondary hover:bg-border hover:text-text-primary"
             >
               Fit view
             </button>
             <button
               type="button"
-              onClick={() => {
-                setTreeMode((v) => !v);
-                setLayoutKey((k) => k + 1);
-              }}
-              className={`ml-2 rounded-md border border-border px-2.5 py-1 text-xs ${treeMode ? 'text-white' : 'bg-bg-card text-text-secondary'} hover:bg-border hover:text-text-primary`}
-              style={treeMode ? { backgroundColor: 'var(--color-tree-toggle)' } : undefined}
+              onClick={resetStocked}
+              disabled={stockedCount === 0}
+              className="ml-2 rounded-md border border-border bg-bg-card px-2.5 py-1 text-xs text-text-secondary enabled:hover:bg-border enabled:hover:text-text-primary disabled:opacity-50"
             >
-              {treeMode ? 'Tree: ON' : 'Tree: OFF'}
+              Reset stock{stockedCount > 0 ? ` (${stockedCount})` : ''}
             </button>
           </Panel>
         </ReactFlow>
@@ -364,11 +400,20 @@ export default function ProductionGraph() {
   );
 }
 
-function EmptyState({ error }: { error?: string }) {
+function EmptyState({ error, onReset }: { error?: string; onReset?: () => void }) {
   if (error) {
     return (
-      <div className="flex h-full w-full items-center justify-center p-6 text-center">
+      <div className="flex h-full w-full flex-col items-center justify-center gap-3 p-6 text-center">
         <p className="text-danger">{error}</p>
+        {onReset && (
+          <button
+            type="button"
+            onClick={onReset}
+            className="rounded-md border border-border bg-bg-card px-3 py-1.5 text-sm text-text-primary hover:bg-border"
+          >
+            Reset recipes
+          </button>
+        )}
       </div>
     );
   }

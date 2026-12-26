@@ -11,8 +11,11 @@ import type { GameData, Item, Building, Recipe } from './types';
 
 const typed = data as GameData;
 
-const itemMap = new Map<string, Item>(typed.items.map((i) => [i.id, i]));
-const itemNameToId = new Map<string, string>(typed.items.map((i) => [i.name, i.id]));
+// the recipe files say "Screws", gameData.json says "Screw"
+const gameItems = typed.items.map((i) => (i.name === 'Screw' ? { ...i, name: 'Screws' } : i));
+
+const itemMap = new Map<string, Item>(gameItems.map((i) => [i.id, i]));
+const itemNameToId = new Map<string, string>(gameItems.map((i) => [i.name, i.id]));
 const buildingMap = new Map<string, Building>(typed.buildings.map((b) => [b.id, b]));
 
 type RawRecipesFile = {
@@ -100,6 +103,16 @@ function buildRecipeIndexes() {
 
 buildRecipeIndexes();
 
+// items the recipes use but gameData.json lacks (equipment, some plants) get their name as id
+for (const recs of Object.values(raw1.data)) {
+  for (const r of recs) {
+    for (const { item: name } of [...r.products, ...r.ingredients]) {
+      if (itemNameToId.has(name)) continue;
+      itemMap.set(name, { id: name, name, slug: name, icon: '', isFluid: false, category: 'intermediate', isRaw: false });
+    }
+  }
+}
+
 const sortedItems = [...itemMap.values()].sort((a, b) => a.name.localeCompare(b.name));
 
 export function getItem(id: string): Item | undefined {
@@ -118,12 +131,18 @@ export function getRecipesForItem(itemId: string): Recipe[] {
   return recipesByItem.get(itemId) ?? [];
 }
 
+// for items with several equal recipes where the alphabetical first is an unusual choice
+const PREFERRED_DEFAULTS: Record<string, string> = { Biomass: 'Biomass (Wood)' };
+
 // The default recipe for an item: prefer non-alternate, then by shortest time.
 export function getDefaultRecipe(itemId: string): Recipe | undefined {
   const recipes = getRecipesForItem(itemId);
   if (recipes.length === 0) return undefined;
   const item = itemMap.get(itemId);
   const name = item?.name ?? '';
+
+  const preferred = recipes.find((r) => r.name === PREFERRED_DEFAULTS[name]);
+  if (preferred) return preferred;
 
   // Prefer recipes whose name matches the item name exactly.
   const normalized = (s: string) => s.replace(/^Alt:\s*/i, '').trim();

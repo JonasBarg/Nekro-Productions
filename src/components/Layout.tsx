@@ -7,15 +7,15 @@ import SummaryPanel from './SummaryPanel';
 
 export default function Layout() {
   return (
-    <div className="flex min-h-screen w-full flex-col gap-4 bg-bg p-4">
+    <div className="flex min-h-screen w-full flex-col gap-4 bg-bg p-4 lg:h-dvh lg:min-h-0 lg:overflow-hidden">
       <nav className="flex flex-col gap-3 sm:flex-row sm:items-end sm:gap-4">
         <ItemSelector />
         <RateInput />
         <ModifierSelector />
       </nav>
 
-      <main className="flex flex-col gap-4 lg:flex-row lg:items-start lg:gap-5">
-        <div className="lg:flex-1">
+      <main className="flex flex-col gap-4 lg:min-h-0 lg:flex-1 lg:flex-row lg:gap-5">
+        <div className="lg:flex lg:min-h-0 lg:min-w-0 lg:flex-1 lg:flex-col">
           <ProductionGraph />
           <div className="mt-4 flex flex-col items-center gap-1">
             <h1
@@ -33,9 +33,9 @@ export default function Layout() {
             </h2>
           </div>
         </div>
-        <aside className="flex w-full flex-col gap-4 lg:max-w-md">
-          <RecipeSelector />
+        <aside className="flex w-full flex-col gap-4 lg:min-h-0 lg:max-w-md">
           <SummaryPanel />
+          <RecipeSelector />
         </aside>
       </main>
     </div>
